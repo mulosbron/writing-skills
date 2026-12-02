@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ConlangProfile",
+  "type": "object",
+  "required": ["language_name", "status", "writing_system", "phonology", "syllable_patterns"],
+  "properties": {
+    "language_name": {"type": "string"},
+    "status": {"type": "string", "enum": ["living_lingua_franca", "regional", "endangered", "dead_classical_arcane"]},
+    "real_world_influences": {"type": "array", "items": {"type": "string"}},
+    "lore_and_theme_hooks": {"type": "array", "items": {"type": "string"}},
+    "writing_system": {"type": "string", "enum": ["alphabet", "abugida", "abjad", "syllabary", "logogram"]},
+    "writing_direction": {"type": "string", "enum": ["LTR", "RTL", "TTB"]},
+    "phonology": {
+      "type": "object",
+      "required": ["consonants", "vowels"],
+      "properties": {
+        "consonants": {"type": "array", "items": {"type": "string"}},
+        "vowels": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "syllable_patterns": {"type": "array", "items": {"type": "string"}},
+    "sound_change_rules": {"type": "array", "items": {"type": "string"}},
+    "dialects": {"type": "array", "items": {"type": "string"}}
+  }
+}

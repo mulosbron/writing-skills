@@ -1,0 +1,15 @@
+{
+  "world_name": "The Ash Sea and the Seven Wharves",
+  "story_genre": "Epic Fantasy",
+  "worldbuilding_deadline_days": 10,
+  "deep_pillars": [
+    "The Ash Seal service economy and craft guilds",
+    "3 rival seafaring sects split from the same root",
+    "A tidally locked coastline and salt storms"
+  ],
+  "hollow_iceberg_hooks": [
+    "The old cartographers of the western glass deserts",
+    "Harbor lanterns made of dragon bones"
+  ],
+  "recovery_primary_world_seed": "The salt smell of a harbor morning, fishing nets, and neighborhood solidarity"
+}

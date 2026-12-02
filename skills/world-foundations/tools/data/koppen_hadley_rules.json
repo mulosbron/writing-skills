@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Koppen Hadley Cell & Climate Modifiers Ruleset",
+    "version": "1.0.0",
+    "source": "https://www.youtube.com/watch?v=5lCbxMZJ4zA"
+  },
+  "mountain_mask_threshold_m": 800,
+  "precipitation_modifiers": {
+    "high_precipitation_factors": [
+      "low_pressure_itcz",
+      "low_pressure_polar_front",
+      "onshore_prevailing_winds",
+      "warm_coastal_current",
+      "mountain_windward_orographic_lift"
+    ],
+    "low_precipitation_factors": [
+      "high_pressure_subtropical_ridge",
+      "offshore_or_parallel_winds",
+      "cold_coastal_current",
+      "continental_interior",
+      "mountain_leeward_rain_shadow"
+    ]
+  },
+  "temperature_modifiers": {
+    "warmer": ["near_equator", "continental_interior_summer", "low_altitude", "warm_current"],
+    "cooler": ["near_poles", "coastal_moderation", "high_altitude", "cold_current"],
+    "seasonal_swing": "Much larger inland than along coasts because land heats and cools faster than water."
+  },
+  "hadley_zones": [
+    {
+      "code": "Af",
+      "name": "Tropical Rainforest",
+      "base_lat_min": 0,
+      "base_lat_max": 10,
+      "rules": "Low-lying equatorial interiors and warm-current/onshore coasts. Displaced windward by rain shadows; shrunk by cold currents."
+    },
+    {
+      "code": "Am",
+      "name": "Tropical Monsoon",
+      "base_lat_min": 5,
+      "base_lat_max": 20,
+      "rules": "Thin transition strip between Af and Aw, coasts with onshore winds, and large continents spanning 30 deg facing a large equatorial ocean (seasonal wind reversal)."
+    },
+    {
+      "code": "Aw",
+      "name": "Tropical Savanna",
+      "base_lat_min": 10,
+      "base_lat_max": 20,
+      "warm_current_extension_max": 30,
+      "rules": "Lowlands outside rainforests. Extends to 25-30 deg with warm currents. Covers both sides of thin islands/peninsulas. Do not fill rain shadows."
+    },
+    {
+      "code": "BWh",
+      "name": "Hot Desert",
+      "base_lat_min": 10,
+      "base_lat_max": 30,
+      "rules": "Poleward half of Hadley cell. Low-lying continental interiors, cold-current/offshore coasts, and leeward rain shadows. Thin-continent deserts are milder and foggy."
+    },
+    {
+      "code": "BSh",
+      "name": "Hot Steppe",
+      "base_lat_min": 10,
+      "base_lat_max": 35,
+      "rules": "Thin transition band around BWh deserts and filler wherever neither desert nor savanna fits."
+    }
+  ]
+}

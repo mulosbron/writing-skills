@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0.0",
+  "description": "LLM function calling (OpenAI / compatible) tool definitions for building Culture, Society, Politics, Invention, Cuisine, and Deep History.",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "run_woac_causality",
+        "description": "Reverse-engineers a random cultural element with the Want-Obstacle-Action-Consequence (WOAC) loop, or produces new cultural layers with the forward loop.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": [
+                "forward",
+                "reverse"
+              ]
+            },
+            "culture": {
+              "type": "string",
+              "description": "Culture name"
+            },
+            "trait": {
+              "type": "string",
+              "description": "The random element examined in reverse mode"
+            },
+            "want": {
+              "type": "string",
+              "description": "Root human want"
+            },
+            "obstacle": {
+              "type": "string",
+              "description": "Environmental or social obstacle"
+            },
+            "action": {
+              "type": "string",
+              "description": "Action developed to overcome the obstacle"
+            },
+            "consequence": {
+              "type": "string",
+              "description": "Resulting cultural consequence"
+            }
+          },
+          "required": [
+            "mode",
+            "culture",
+            "want",
+            "obstacle",
+            "action"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "simulate_environmental_culture",
+        "description": "Simulates a bottom-up 6-layer culture profile from landscape, climate, resource, and natural threat pressures.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "movement_cost": {
+              "type": "string",
+              "enum": [
+                "high",
+                "low"
+              ]
+            },
+            "visibility": {
+              "type": "string",
+              "enum": [
+                "open",
+                "low"
+              ]
+            },
+            "defensibility": {
+              "type": "string",
+              "enum": [
+                "high",
+                "low"
+              ]
+            },
+            "connectivity": {
+              "type": "string",
+              "enum": [
+                "isolated",
+                "hub"
+              ]
+            },
+            "predictability": {
+              "type": "string",
+              "enum": [
+                "high",
+                "low"
+              ]
+            },
+            "survival_stress": {
+              "type": "string",
+              "enum": [
+                "high",
+                "low"
+              ]
+            },
+            "resource_cycling": {
+              "type": "string",
+              "enum": [
+                "storable",
+                "perishable",
+                "burst"
+              ]
+            },
+            "resource_profile": {
+              "type": "string",
+              "enum": [
+                "survival_scarcity",
+                "controlled_scarcity",
+                "fertile_abundance",
+                "depletable_abundance",
+                "non_survival_surplus"
+              ]
+            },
+            "threat_type": {
+              "type": "string",
+              "enum": [
+                "predictable_defensible",
+                "random_undefensible"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "movement_cost",
+            "visibility",
+            "predictability",
+            "survival_stress",
+            "resource_cycling",
+            "resource_profile",
+            "threat_type"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "analyze_class_and_mobility",
+        "description": "Analyzes Weber's Wealth/Power/Status balance or produces a mobility arc with a dramatic cost from 5 paths up / 5 falls down.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cmd": {
+              "type": "string",
+              "enum": [
+                "weber",
+                "mobility"
+              ]
+            },
+            "name": {
+              "type": "string"
+            },
+            "wealth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "power": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "status": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "caste": {
+              "type": "boolean"
+            },
+            "role": {
+              "type": "string"
+            },
+            "up": {
+              "type": "string",
+              "enum": [
+                "skill",
+                "wealth",
+                "marriage",
+                "service",
+                "knowledge"
+              ]
+            },
+            "down": {
+              "type": "string",
+              "enum": [
+                "disgrace",
+                "bankruptcy",
+                "exile",
+                "patron_loss",
+                "scandal"
+              ]
+            }
+          },
+          "required": [
+            "cmd"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "build_invention_loop",
+        "description": "Produces an invention, a new political institution, friction, and the next loop problem from a problem with the 7-Step Invention and Institution Loop.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "problem": {
+              "type": "string"
+            },
+            "resource": {
+              "type": "string"
+            },
+            "prototype": {
+              "type": "string"
+            },
+            "supply_chain": {
+              "type": "string"
+            },
+            "buyer": {
+              "type": "string",
+              "enum": [
+                "single_patron",
+                "collective_community",
+                "guild_trade",
+                "state_military"
+              ]
+            },
+            "carrier": {
+              "type": "string"
+            },
+            "displaced": {
+              "type": "string"
+            },
+            "new_problem": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "problem",
+            "resource",
+            "prototype",
+            "supply_chain",
+            "buyer",
+            "carrier",
+            "displaced",
+            "new_problem"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "generate_culinary_culture",
+        "description": "Builds a consistent culinary culture from fuel access, the Dorian Fuller pottery-agriculture sequence, staple, and class structure.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "culture": {
+              "type": "string"
+            },
+            "staple": {
+              "type": "string"
+            },
+            "fuel": {
+              "type": "string",
+              "enum": [
+                "scarce",
+                "abundant",
+                "geothermal",
+                "freeze_dry"
+              ]
+            },
+            "tech_order": {
+              "type": "string",
+              "enum": [
+                "agriculture_first",
+                "pottery_first",
+                "simultaneous"
+              ]
+            },
+            "era": {
+              "type": "string",
+              "enum": [
+                "pre_industrial",
+                "industrialized"
+              ]
+            },
+            "mill_owner": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "culture",
+            "staple",
+            "fuel",
+            "tech_order"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "design_precursor_and_history",
+        "description": "Designs one of 5 precursor fates, an outlasting threat, an heir dilemma, and an early migration link.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "fate": {
+              "type": "string",
+              "enum": [
+                "unknown",
+                "still_around",
+                "ascended",
+                "slow_fade",
+                "hubris_calamity"
+              ]
+            },
+            "justifies": {
+              "type": "string"
+            },
+            "outlasting_problem": {
+              "type": "string"
+            },
+            "migration": {
+              "type": "string"
+            },
+            "modern_scar": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "fate"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "validate_world_coherence",
+        "description": "Checks a world JSON file against WOAC, 6 culture layers, non-monolith, official vs real power, Weber balance, and invention friction rules.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "json_file": {
+              "type": "string",
+              "description": "Path of the world JSON file to check"
+            }
+          },
+          "required": [
+            "json_file"
+          ]
+        }
+      }
+    }
+  ]
+}

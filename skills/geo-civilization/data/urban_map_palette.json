@@ -1,0 +1,25 @@
+{
+  "thermal_density_palette": {
+    "low_density_residential": { "hex": "#FFF3B0", "meaning": "Low density, large lots / suburban or elite fabric" },
+    "medium_density_residential": { "hex": "#F4B942", "meaning": "Medium density (200-600 people/block)" },
+    "high_density_overcrowded": { "hex": "#D94E3B", "meaning": "Extreme density, trade junctions or cramped informal districts" }
+  },
+  "functional_palette": {
+    "parks_and_green": "#4CAF50",
+    "water_and_rivers": "#7EC8E3",
+    "state_institutions": "#9B7EDE",
+    "industry_dirty_gray": "#6E737B"
+  },
+  "line_hierarchy_px": {
+    "highways_drawn_last": 5.0,
+    "major_avenues_bones": 3.2,
+    "collector_diagonals": 2.0,
+    "secondary_streets_nerves": 1.0
+  },
+  "service_ratios": {
+    "medium_block_population_range": [200, 600],
+    "primary_school_max_distance_m": 500,
+    "primary_school_dense_interval_blocks": "1 per 4-5 blocks",
+    "industry_rules": ["Downwind", "Downstream", "Connected to heavy transport"]
+  }
+}

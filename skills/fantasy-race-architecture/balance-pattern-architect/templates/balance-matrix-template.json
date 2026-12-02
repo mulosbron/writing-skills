@@ -1,0 +1,65 @@
+{
+  "worldName": "Untitled Setting",
+  "balanceMode": "cross-mixed",
+  "balanceAxes": [
+    {
+      "id": "visual_brightness",
+      "name": "Visual Luminance Perception",
+      "lowPole": "Sees everything as dark",
+      "middleBaseline": "Sees the real world",
+      "highPole": "Sees everything as visibly brighter"
+    },
+    {
+      "id": "imagination",
+      "name": "Imagination & Mind-Eye Link",
+      "lowPole": "Lacks imagination",
+      "middleBaseline": "Imagines as humans do",
+      "highPole": "Imagines concretely in perceived space"
+    },
+    {
+      "id": "fear_response",
+      "name": "Instinctive Fear Response",
+      "lowPole": "Flees established danger",
+      "middleBaseline": "Evaluates threat situationally",
+      "highPole": "Charges toward danger to smother it"
+    }
+  ],
+  "species": [
+    {
+      "id": "species_a",
+      "name": "Species A (Low-Extreme Anchor)",
+      "roleInBalance": "cross-mixed",
+      "internalTraits": {
+        "axisPositions": {
+          "visual_brightness": "low",
+          "imagination": "low",
+          "fear_response": "low"
+        }
+      }
+    },
+    {
+      "id": "species_b",
+      "name": "Species B (Middle Baseline)",
+      "roleInBalance": "baseline-middle",
+      "internalTraits": {
+        "axisPositions": {
+          "visual_brightness": "middle",
+          "imagination": "middle",
+          "fear_response": "high"
+        }
+      }
+    },
+    {
+      "id": "species_c",
+      "name": "Species C (High-Extreme Anchor)",
+      "roleInBalance": "cross-mixed",
+      "internalTraits": {
+        "axisPositions": {
+          "visual_brightness": "high",
+          "imagination": "high",
+          "fear_response": "low"
+        }
+      }
+    }
+  ]
+}

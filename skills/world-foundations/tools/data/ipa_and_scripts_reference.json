@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "title": "Conlang IPA Presets, Writing Systems & External Tool Directory",
+    "version": "1.0.0",
+    "sources": [
+      "https://www.youtube.com/watch?v=pdyfO5NCIlY",
+      "https://www.youtube.com/watch?v=um9Y-BT19ZM"
+    ]
+  },
+  "writing_systems": [
+    {"type": "alphabet", "description": "Both vowels and consonants are written as full separate letters. Easiest for keyboard typing (e.g. Latin, Klingon)."},
+    {"type": "abugida", "description": "Consonant base characters modified by diacritical marks (top/middle/bottom) for vowels (e.g. Devanagari, Sindarin Tengwar)."},
+    {"type": "abjad", "description": "Vowels are implicit or mostly omitted (e.g. Arabic as an impure abjad)."},
+    {"type": "syllabary", "description": "Each glyph represents an entire syllable (e.g. Japanese Kana)."},
+    {"type": "logogram", "description": "Each symbol represents a whole word or morpheme (e.g. Mandarin Chinese, Arrival circular logograms)."}
+  ],
+  "external_tools": [
+    {"name": "Vulgarlang", "category": "Full Conlang Generator", "use": "Generates phonology, IPA chart, morphology, grammar rules, and vocabulary."},
+    {"name": "Awkwords", "category": "Word Generator", "use": "Pattern-based word generation using sub-patterns (e.g. V, C, CVC(A))."},
+    {"name": "Lexifer", "category": "Word Generator (Code-friendly)", "use": "Weighted phoneme and syllable pattern word generator."},
+    {"name": "Gen", "category": "Word Generator", "use": "Pattern-based lexicon generator similar to Awkwords."},
+    {"name": "Omniglot", "category": "Script Inspiration", "use": "Comprehensive catalog of real-world and constructed writing systems."},
+    {"name": "Grapheon", "category": "Glyph Generator", "use": "Evolutionary stroke generator for organically refining custom scripts."},
+    {"name": "Calligraphr", "category": "Font Maker", "use": "75-character free template (digital or scan) exporting installable .otf/.ttf fonts."}
+  ],
+  "sound_change_patterns": [
+    {"name": "Vowel Raising (Umlaut)", "example": "a > e / _C(i|u) (kalati -> kelati)"},
+    {"name": "Intervocalic Lenition", "example": "p > f / V_V"},
+    {"name": "Initial Stop Softening", "example": "kh > k / #_"},
+    {"name": "Apocope (Final Vowel Deletion)", "example": "V > 0 / _# (kelati -> kelet)"},
+    {"name": "Final Consonant Weakening", "example": "t > th / _# (kelet -> keleth)"},
+    {"name": "Unstressed Vowel Reduction", "example": "V_unstressed > schwa"},
+    {"name": "Loanword Epenthesis", "example": "#(st|sk) > #y(st|sk) (Latin schola -> Welsh ysgol)"}
+  ],
+  "ipa_starter_inventories": {
+    "melodic_elvish_like": {
+      "C": ["l", "r", "n", "m", "s", "th", "v", "f", "t", "k", "p", "h", "y"],
+      "V": ["a", "e", "i", "o", "u", "ae", "ie"],
+      "patterns": ["CV", "CVC", "VCV", "CV(C)V"]
+    },
+    "harsh_guttural": {
+      "C": ["k", "g", "q", "kh", "gh", "r", "z", "d", "t", "b", "m", "n", "sh"],
+      "V": ["a", "u", "o", "e"],
+      "patterns": ["CVC", "CVCC", "CCVC"]
+    },
+    "sanskrit_inspired_ancient": {
+      "C": ["p", "ph", "b", "bh", "t", "th", "d", "dh", "k", "kh", "g", "m", "n", "r", "l", "v", "s", "sh", "h"],
+      "V": ["a", "aa", "i", "ii", "u", "uu", "e", "o"],
+      "patterns": ["CV", "CVC", "V(C)V", "CVCV"]
+    }
+  }
+}

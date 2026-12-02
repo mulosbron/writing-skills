@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Religion",
+  "type": "object",
+  "required": ["name", "environment", "corpse_strategy", "theism", "worship_structure", "involvement"],
+  "properties": {
+    "name": { "type": "string" },
+    "environment": { "type": "string" },
+    "corpse_strategy": { "type": "string", "enum": ["destroy", "recycle", "preserve"] },
+    "theism": { "type": "string", "enum": ["monotheistic", "polytheistic", "non-theistic"] },
+    "worship_structure": { "type": "string", "enum": ["theocratic", "formal", "informal"] },
+    "involvement": { "type": "string", "enum": ["direct", "indirect", "subtle"] },
+    "intuitive_philosophy": { "type": "string" },
+    "reflective_philosophy": { "type": "string" },
+    "virtues": { "type": "array", "items": { "type": "string" } },
+    "sins": { "type": "array", "items": { "type": "string" } },
+    "codified_laws": { "type": "array", "items": { "type": "string" } },
+    "sociological_trends": { "type": "object" },
+    "founding_myth_seed": { "type": "string" }
+  }
+}

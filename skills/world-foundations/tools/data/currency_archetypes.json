@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "title": "Fantasy Economy Wealth, Steering, Objectives & Currency Archetypes",
+    "version": "1.0.0",
+    "sources": [
+      "https://www.youtube.com/watch?v=PvmXJ_oe870",
+      "https://www.youtube.com/watch?v=uM5sDP5iF1o"
+    ]
+  },
+  "value_formula": "Value = Utility + Scarcity + Demand",
+  "money_types": [
+    {
+      "type": "commodity",
+      "description": "Has intrinsic market value; easily preserved and quantifiable.",
+      "examples": ["Gold/Silver/Copper coinage", "Standardized textiles/silk (e.g. Banu, Sari)", "Furs (e.g. Topfar)", "Spices (e.g. Crass, Aurum)"]
+    },
+    {
+      "type": "representative",
+      "description": "No inherent value itself; represents a claim on stored commodity.",
+      "examples": ["Clay or wooden tally tablets representing gold/fabric", "Warehouse grain receipts"]
+    },
+    {
+      "type": "fiat",
+      "description": "Value exists solely through market consensus and state backing.",
+      "examples": ["Paper banknotes (historically 7th century China onward)"]
+    }
+  ],
+  "wealth_archetypes": [
+    {"category": "Land", "context": "Sedentary agrarian/feudal societies where fertile land is scarce (Medieval Europe)."},
+    {"category": "Livestock", "context": "Societies with abundant land where herds represent material & social capital (Zulu, Maasai cattle)."},
+    {"category": "Strategic Metals", "context": "Bronze/Iron Age states controlling tin, copper, or iron (Hittites)."},
+    {"category": "Food Staples", "context": "Redistributive empires with state granaries (Inca maize/potatoes; Egypt/Mesopotamia grain)."},
+    {"category": "Luxury Goods", "context": "Long-distance prestige trade (saffron, cinnamon, Tyrian purple dye)."},
+    {"category": "Fantasy / Arcane", "context": "Spell-fueling metals, dragon scales, magical flora/fauna, dead-god relics, bound spirit labor, memories/secrets."}
+  ],
+  "steering_models": [
+    {"id": "open_market_unregulated", "label": "Lightly Regulated Market (Medieval/Renaissance guilds, charters, privateers)"},
+    {"id": "regulated_market", "label": "Regulated Market (Anti-monopoly laws, strategic state reserves)"},
+    {"id": "hybrid", "label": "Hybrid (Free merchants + noble tribute or guild monopolies)"},
+    {"id": "command_palace_temple", "label": "Command Economy (King, priesthood, palace redistribution, corvee labor)"},
+    {"id": "post_scarcity", "label": "Post-Scarcity Allocation (AI Minds / boundless magic; no money or private property)"}
+  ],
+  "economic_objectives": [
+    "Military expansion & standing army maintenance (Roman Empire)",
+    "Rigid warrior-caste stability (Feudal Japan)",
+    "Divine order & monumental architecture (Ancient Egypt / Ma'at)",
+    "Internal self-sufficiency & social harmony (Ming China)",
+    "Sustaining arcane elite / sorcerer-kings",
+    "Post-apocalyptic preservation & renewal",
+    "Theocratic religious contribution"
+  ]
+}

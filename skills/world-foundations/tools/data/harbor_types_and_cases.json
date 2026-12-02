@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "title": "Harbor Types, Criteria & Historical Choke-Point Benchmarks",
+    "version": "1.0.0",
+    "source": "https://www.youtube.com/watch?v=JB_3yQH7Qvc"
+  },
+  "core_harbor_requirements": [
+    {"id": "deep", "label": "Deep", "reason": "Ships do not drag hulls against the seabed."},
+    {"id": "open", "label": "Open", "reason": "Enough maneuvering room for vessels."},
+    {"id": "safe", "label": "Safe", "reason": "Free of submerged rocks and reefs."},
+    {"id": "sheltered", "label": "Sheltered", "reason": "Protected above water from winds/waves and below water from strong currents."}
+  ],
+  "artificial_remedies": ["Dredging the seabed", "Blasting/destroying rocks", "Building breakwaters"],
+  "natural_harbor_types": [
+    {"type": "fjord", "description": "Glacially carved inlet valley with steep mountain slopes."},
+    {"type": "estuary", "description": "Enclosed area where a river meets the sea."},
+    {"type": "ria", "description": "Submerged river valley with tree-like branches and a small river feeding it."},
+    {"type": "coastal_lagoon", "description": "Large shallow coastal pool with a breach into the ocean."},
+    {"type": "strait", "description": "Narrow waterway between mainland and an island or two landmasses."},
+    {"type": "bay", "description": "Naturally enclosed indentation of the coastline."},
+    {"type": "river_port", "description": "Inland port situated on riverbanks or a river island."}
+  ],
+  "historical_benchmarks": [
+    {"name": "Byzantium / Constantinople", "strength": "Strait choke point (Black Sea <-> Mediterranean) + Golden Horn natural harbor; easily defended."},
+    {"name": "Malacca", "strength": "Strait of Malacca choke point (China <-> India) on predictable monsoon trade routes."},
+    {"name": "Venice", "strength": "Defensible lagoon/swamp midpoint between Western Europe and Eastern Mediterranean."},
+    {"name": "Alexandria", "strength": "Dredged & built-up harbor linking the Nile River interior to Mediterranean sea trade."},
+    {"name": "Zanzibar", "strength": "Island base for Asian merchants accessing East African interior goods."},
+    {"name": "Crimea & Vladivostok", "strength": "Ice-free winter ports (strategic contrast to frozen St. Petersburg)."},
+    {"name": "New York Harbor", "strength": "Double-layered shelter (Lower + perpendicular Upper Bay), dredged deep, multiple exits, Hudson River access."},
+    {"name": "Pearl Harbor", "strength": "Single narrow entry, enclosed wide interior, central island, surrounded by hills, mid-Pacific position."}
+  ],
+  "infrastructure": ["Piers & quay walls", "Ox-powered cranes & metal hooks", "Weighing scales", "Customs office", "Warehouses", "Lighthouses", "Trading posts", "Rowboat/tug docks", "Channel buoys"],
+  "defenses": ["Harbor walls", "Flanking towers & forts", "Harbor boom chain", "Surrounding hills & barrier islands"]
+}

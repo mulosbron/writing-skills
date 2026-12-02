@@ -1,0 +1,40 @@
+{
+  "planet": {
+    "name": "No-Terra Alpha",
+    "star_luminosity_solar": 0.75,
+    "orbital_distance_au": 0.85,
+    "planet_mass_earth": 0.8,
+    "planet_radius_earth": 1.0,
+    "moon_mass_lunar": 1.5,
+    "moon_distance_earth_radii": 50.0,
+    "atmosphere_h2s_pct": 1.0
+  },
+  "sapience_candidates": [
+    {
+      "name": "Solarin (Savannah Endurance Runners)",
+      "has_cephalization": true,
+      "brain_volume_cc": 680,
+      "symmetry": "bilateral",
+      "limb_count": 4,
+      "manipulator_limbs": 2,
+      "habitat_medium": "land",
+      "diet_origin": "predator",
+      "social_living": true,
+      "complex_communication": true,
+      "scale_factor_vs_baseline": 1.15
+    },
+    {
+      "name": "Vasomnus (Invertebrate Neural-Parasite)",
+      "has_cephalization": true,
+      "brain_volume_cc": 520,
+      "symmetry": "radial",
+      "limb_count": 8,
+      "manipulator_limbs": 2,
+      "habitat_medium": "land",
+      "diet_origin": "predator",
+      "social_living": true,
+      "complex_communication": true,
+      "scale_factor_vs_baseline": 0.6
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "geo-civilization",
+  "version": "1.0.0",
+  "language": "en",
+  "description": "Modular AI skills, tools, Python scripts, and data that model how geography shapes cities, borders, mountain systems, and civilizations.",
+  "skills": [
+    {
+      "id": "geo-civilization-architect",
+      "path": "geo-civilization-architect/SKILL.md",
+      "focus": "Problems-Opportunities-Interconnectivity framework, civilization dynamics in 7 biomes, and primate cities"
+    },
+    {
+      "id": "mountain-worldbuilder",
+      "path": "mountain-worldbuilder/SKILL.md",
+      "focus": "Tectonic formation, microclimate/hazards, mountain economy, vertical cultures, mountain warfare, and sacred mountains"
+    },
+    {
+      "id": "multi-era-city-placer",
+      "path": "multi-era-city-placer/SKILL.md",
+      "focus": "City placement dynamics across 5 eras, fall lines, city-states, and urban momentum"
+    },
+    {
+      "id": "empire-border-simulator",
+      "path": "empire-border-simulator/SKILL.md",
+      "focus": "Travel cost, trade networks, shallow-water control, and evolutionary strategy mutation"
+    },
+    {
+      "id": "modern-urban-cartographer",
+      "path": "modern-urban-cartographer/SKILL.md",
+      "focus": "10 practical rules for modern city cartography, density/hierarchy coding, and block math"
+    },
+    {
+      "id": "determinism-critic",
+      "path": "determinism-critic/SKILL.md",
+      "focus": "Critique of geographic determinism, the chicken-and-egg dilemma, and an audit of human agency/institutions"
+    }
+  ],
+  "scripts": [
+    "scripts/geo_civ_cli.py",
+    "scripts/empire_simulator.py",
+    "scripts/city_placement_scorer.py",
+    "scripts/urban_block_calculator.py",
+    "scripts/mountain_region_generator.py",
+    "scripts/determinism_auditor.py"
+  ],
+  "tools": [
+    "tools/tool_definitions.json",
+    "tools/interactive_empire_sim.html"
+  ],
+  "data": [
+    "data/biomes_and_cases.json",
+    "data/terrain_travel_costs.json",
+    "data/urban_map_palette.json",
+    "data/sample_world.json"
+  ],
+  "templates": [
+    "templates/civilization_dossier_template.md",
+    "templates/city_evolution_sheet.md",
+    "templates/mountain_campaign_brief.md"
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=pqpWr9k6Mno",
+    "https://www.youtube.com/watch?v=gr7h-QdGINk",
+    "https://www.youtube.com/watch?v=8sn_6xKotUU",
+    "https://www.youtube.com/watch?v=LeuAK_7jACM",
+    "https://www.youtube.com/watch?v=N4a_1P1yfZw"
+  ]
+}

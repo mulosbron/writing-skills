@@ -1,0 +1,14 @@
+{
+  "title": "The Night Physicians",
+  "tone": "dark",
+  "setting": "The ancient, unmapped dense forest north of town",
+  "entity_form": "Silent silhouettes of surgeons in long coats who abduct lone walkers on misty nights",
+  "historical_kernel": "Illegal cadaver theft and disappearances allowed by legal loopholes in an earlier era",
+  "taboo_or_bias": "Deep social distrust of powerful institutions exploiting marginal and unprotected groups",
+  "unfalsifiable_gap": "Because the depths of the forest were never mapped and mist cuts visibility, no one can prove what is or is not there.",
+  "usage_evolution": "Over time it merged with rumors of secret state vehicles and closed hospitals.",
+  "cultural_mutation": {
+    "target_context": "imperial-monotheism",
+    "mutation_effect": "An expansionist monotheistic religion forces the local being into an 'angel or devil' binary, turning the old nature spirit into a heretical demon or a saint's miracle."
+  }
+}

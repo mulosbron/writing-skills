@@ -1,0 +1,79 @@
+{
+  "world_name": "The Steppe and the Fen Coasts (Sample Test World)",
+  "medium_goal": "linear_narrative",
+  "cultures": [
+    {
+      "name": "The Red Belt Nomads",
+      "north_star": "Cavalry clans following seasonal pasture on the open steppe, with a hierarchy built around the scarcity of red dye",
+      "woac_chains": [
+        {
+          "want": "Survive constant clan raids",
+          "obstacle": "Rival clans see them as divided and weak and plunder them",
+          "action": "All warriors adopt red robes to show unity and deter attackers",
+          "consequence": "Because red dye is expensive and scarce, full red is reserved for elite warriors; a status symbol and hierarchy are born"
+        },
+        {
+          "want": "Move a herd of 200 head safely across open plain to new pasture",
+          "obstacle": "Visibility from kilometers away and zero cover",
+          "action": "Develop outrider scouts and a signal language of flags/smoke/whistles",
+          "consequence": "Speed and situational awareness become the highest virtue, outriders the most prestigious class"
+        }
+      ],
+      "six_layers": {
+        "survival_material": "Nomadic tent life tied to the seasonal pasture cycle, herding, and a high-heat quick-frying cuisine.",
+        "social_organization": "Because of unpredictable steppe storms the law of hospitality is basic infrastructure; in crisis whoever has the clearest plan leads, not whoever holds the title.",
+        "value_systems": "Speed, foresight, keeping one's word, and the red-robe honor code.",
+        "worldview_temporal": "Time is measured not by calendar but by pasture bursts and herd migrations; random steppe lightning is taken as a divine warning.",
+        "symbolic_expression": "A full red robe shows high status, a red stripe the common people; signal flags are clan heraldry.",
+        "daily_reflexes": "Waking before dawn to scan the horizon; suspicion of anything that looks still and silent."
+      },
+      "everyday_livelihood": {
+        "food_producers": "Herding families, dairy processors, and seasonal barterers",
+        "common_jobs": ["herder", "outrider scout", "saddle and tent maker", "red root-dye gatherer"]
+      },
+      "what_culture_is_wrong_about": "They do not know that red dye is not only a rare root but a mineral produced cheaply in the southern ports; they believe the dye has a supernatural power of unity.",
+      "internal_disagreements": [
+        "Young scouts want permanent trade with the southern iron town, while elders argue that settling will soften the clan.",
+        "There is active guild-clan tension over whether the red dye ban should be relaxed for artisans."
+      ]
+    }
+  ],
+  "social_classes": [
+    {
+      "name": "The Red Vanguard (Warrior Elite)",
+      "wealth": 5,
+      "power": 8,
+      "status": 9,
+      "mobility_paths_up": ["service", "skill"],
+      "mobility_cost": "Taking the foremost risk for the clan for life; one act of cowardice erases the whole family's honor"
+    },
+    {
+      "name": "Caravan Brokers (Newly Rich Merchants)",
+      "wealth": 9,
+      "power": 4,
+      "status": 3,
+      "mobility_paths_up": ["wealth", "knowledge"],
+      "mobility_cost": "Constant humiliation in the clan assembly as 'landless/honorless new money'"
+    }
+  ],
+  "politics_and_institutions": {
+    "official_authority": "The Grand Assembly of the Clans and a symbolic High Chief",
+    "real_power_holder": "The Vanguard Council, which controls the red dye supply and migration-route intelligence, and its financiers the Caravan Brokers",
+    "enforcement": "Honor duels within the clan and exclusion from the migration (exile = de facto death on the steppe)",
+    "pre_existing_tensions": [
+      "A pasture border tax crisis with the southern fen polder council",
+      "The emergence of smugglers breaking the red dye monopoly"
+    ],
+    "institutional_failure_scenario": "If the Vanguard Council cannot find safe pasture in a winter famine, the assembly dissolves and a bloody leadership split begins among the clans."
+  },
+  "inventions": [
+    {
+      "name": "The Ever-Keen Enchanted Plow (Border Valley)",
+      "problem": "Heavy clay soil wears out an iron plow in 1-2 seasons; iron ore is 3 valleys away and expensive.",
+      "clumsy_first_version": "A local magic made by a blacksmith and a hedge witch that can be applied to only 20 plows a year and must be renewed every autumn.",
+      "emerging_institution": "The Hedge Witch and Farmer Cooperative (a new maintenance institution independent of village blacksmiths).",
+      "friction_displaced_group": "The Iron Town Council 3 valleys away, which earns half its income from spring plow sales (it declares the magic a sin and imposes an iron embargo).",
+      "new_problem_created": "When village blacksmiths lose work and migrate, no one is left to mend a cart wheel; the Iron Town turns to weapons production to survive."
+    }
+  ]
+}

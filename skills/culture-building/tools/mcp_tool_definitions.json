@@ -1,0 +1,290 @@
+{
+  "mcp_version": "2025-03-26",
+  "server_name": "worldbuilding-skillset-tools",
+  "description": "MCP-compatible tool definitions for building Culture, Society, Politics, Invention, Cuisine, and History (run through scripts/wb_cli.py).",
+  "tools": [
+    {
+      "name": "wb_woac_engine",
+      "description": "Produces a WOAC (Want-Obstacle-Action-Consequence) forward or reverse-engineered chain.",
+      "cli_mapping": "python3 scripts/wb_cli.py woac",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "forward",
+              "reverse"
+            ]
+          },
+          "culture": {
+            "type": "string"
+          },
+          "want": {
+            "type": "string"
+          },
+          "obstacle": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "consequence": {
+            "type": "string"
+          },
+          "trait": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mode",
+          "culture",
+          "want",
+          "obstacle",
+          "action"
+        ]
+      }
+    },
+    {
+      "name": "wb_env_culture_sim",
+      "description": "Produces 6 Culture Layers from 4 environmental pressures (Landscape, Climate, Resource, Natural Threat).",
+      "cli_mapping": "python3 scripts/wb_cli.py env",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "movement_cost": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          },
+          "visibility": {
+            "type": "string",
+            "enum": [
+              "open",
+              "low"
+            ]
+          },
+          "defensibility": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          },
+          "connectivity": {
+            "type": "string",
+            "enum": [
+              "isolated",
+              "hub"
+            ]
+          },
+          "predictability": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          },
+          "survival_stress": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          },
+          "resource_cycling": {
+            "type": "string",
+            "enum": [
+              "storable",
+              "perishable",
+              "burst"
+            ]
+          },
+          "resource_profile": {
+            "type": "string"
+          },
+          "threat_type": {
+            "type": "string",
+            "enum": [
+              "predictable_defensible",
+              "random_undefensible"
+            ]
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    },
+    {
+      "name": "wb_class_mobility",
+      "description": "Weber stratification (Wealth/Power/Status) and 5 paths up / 5 falls down mobility engine.",
+      "cli_mapping": "python3 scripts/wb_cli.py class",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "cmd": {
+            "type": "string",
+            "enum": [
+              "weber",
+              "mobility"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "wealth": {
+            "type": "integer"
+          },
+          "power": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "integer"
+          },
+          "role": {
+            "type": "string"
+          },
+          "up": {
+            "type": "string"
+          },
+          "down": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "cmd"
+        ]
+      }
+    },
+    {
+      "name": "wb_invention_loop",
+      "description": "7-Step Invention and Institution Loop (problem -> candidates -> first prototype -> institution -> carrier -> friction -> new problem).",
+      "cli_mapping": "python3 scripts/wb_cli.py invention",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "problem": {
+            "type": "string"
+          },
+          "resource": {
+            "type": "string"
+          },
+          "prototype": {
+            "type": "string"
+          },
+          "supply_chain": {
+            "type": "string"
+          },
+          "buyer": {
+            "type": "string"
+          },
+          "carrier": {
+            "type": "string"
+          },
+          "displaced": {
+            "type": "string"
+          },
+          "new_problem": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "problem",
+          "resource",
+          "prototype",
+          "supply_chain",
+          "carrier",
+          "displaced",
+          "new_problem"
+        ]
+      }
+    },
+    {
+      "name": "wb_culinary_generator",
+      "description": "Builds a culinary culture from fuel, pottery-agriculture sequence, and labor/status dynamics.",
+      "cli_mapping": "python3 scripts/wb_cli.py culinary",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "culture": {
+            "type": "string"
+          },
+          "staple": {
+            "type": "string"
+          },
+          "fuel": {
+            "type": "string"
+          },
+          "tech_order": {
+            "type": "string"
+          },
+          "era": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "culture",
+          "staple"
+        ]
+      }
+    },
+    {
+      "name": "wb_precursor_architect",
+      "description": "Precursor civilization (5 fates) and early migration/deep history architect.",
+      "cli_mapping": "python3 scripts/wb_cli.py precursor",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "fate": {
+            "type": "string"
+          },
+          "justifies": {
+            "type": "string"
+          },
+          "outlasting_problem": {
+            "type": "string"
+          },
+          "migration": {
+            "type": "string"
+          },
+          "modern_scar": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "fate"
+        ]
+      }
+    },
+    {
+      "name": "wb_validate_world",
+      "description": "Checks a world JSON file against consistency rules.",
+      "cli_mapping": "python3 scripts/wb_cli.py validate",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "json_file": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "json_file"
+        ]
+      }
+    }
+  ]
+}

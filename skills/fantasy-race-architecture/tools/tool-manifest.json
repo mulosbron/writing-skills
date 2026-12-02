@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "writing-skills",
+  "package": "@writing-skills/fantasy-race-architecture",
+  "tools": [
+    {
+      "name": "generate_balance_matrix",
+      "description": "Generates an odd-numbered Balance Pattern matrix across shared internal axes (visual brightness, imagination, fear response, scale self-perception, temporal horizon) in aligned or cross-mixed mode.",
+      "module": "tools/balance-matrix.tool.js",
+      "cli": "node scripts/cli.js balance",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "raceCount": {
+            "type": "integer",
+            "minimum": 3,
+            "default": 3,
+            "description": "Number of species in the cast (odd numbers recommended to preserve a middle baseline)."
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["aligned", "cross-mixed"],
+            "default": "cross-mixed",
+            "description": "Whether extremes stack identically on each species or cross-mix across axes."
+          },
+          "axes": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "List of built-in axis IDs (visual_brightness, imagination, fear_response, scale_self_perception, temporal_horizon, moral_reflex)."
+          },
+          "worldName": { "type": "string" }
+        }
+      }
+    },
+    {
+      "name": "audit_costume_risk",
+      "description": "Audits a fantasy species cast JSON to detect the 'People in Costumes' anti-pattern by scoring superficial visual checkboxes vs. non-transferable internal traits and posture/movement causality.",
+      "module": "tools/costume-detector.tool.js",
+      "cli": "node scripts/cli.js audit-costume <cast.json>",
+      "parameters": {
+        "type": "object",
+        "required": ["castFile"],
+        "properties": {
+          "castFile": {
+            "type": "string",
+            "description": "Path to a species cast JSON file conforming to schemas/species-cast.schema.json."
+          }
+        }
+      }
+    },
+    {
+      "name": "check_evolution_loop",
+      "description": "Verifies the 4-stage Congruent Evolution Loop (Environment -> Internal -> External/Culture -> Environment) and Maze Constraints across a species cast.",
+      "module": "tools/evolution-loop.tool.js",
+      "cli": "node scripts/cli.js check-loop <cast.json>",
+      "parameters": {
+        "type": "object",
+        "required": ["castFile"],
+        "properties": {
+          "castFile": {
+            "type": "string",
+            "description": "Path to a species cast JSON file."
+          }
+        }
+      }
+    },
+    {
+      "name": "run_gunshot_test",
+      "description": "Stress-tests a species cast against a crisis trigger ('Someone fires a gun. Who stays? Who flees? Who fired it?') and verifies behavioral divergence driven by internal constraints.",
+      "module": "tools/gunshot-simulator.tool.js",
+      "cli": "node scripts/cli.js gunshot-test <cast.json>",
+      "parameters": {
+        "type": "object",
+        "required": ["castFile"],
+        "properties": {
+          "castFile": { "type": "string" },
+          "trigger": {
+            "type": "string",
+            "description": "Optional custom crisis trigger prompt."
+          }
+        }
+      }
+    }
+  ]
+}

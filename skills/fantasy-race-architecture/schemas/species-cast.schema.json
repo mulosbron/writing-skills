@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://writing-skills.local/schemas/species-cast.schema.json",
+  "title": "Fantasy Species Cast Schema",
+  "description": "Structured representation of an internal-first fantasy species cast built with Balance Patterns and Congruent Evolution Loops.",
+  "type": "object",
+  "required": ["worldName", "balanceAxes", "species"],
+  "properties": {
+    "worldName": { "type": "string", "minLength": 1 },
+    "sourceReference": { "type": "string" },
+    "incitingCrisis": {
+      "type": "object",
+      "properties": {
+        "prompt": { "type": "string" },
+        "constraints": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "balanceAxes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "lowPole", "middleBaseline", "highPole"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "lowPole": { "type": "string" },
+          "middleBaseline": { "type": "string" },
+          "highPole": { "type": "string" }
+        }
+      }
+    },
+    "species": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "environment", "internalTraits", "externalManifestations", "culture"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "roleInBalance": {
+            "type": "string",
+            "enum": ["low-extreme", "baseline-middle", "high-extreme", "cross-mixed"]
+          },
+          "environment": {
+            "type": "object",
+            "required": ["biome", "terrain", "perceptualEffect"],
+            "properties": {
+              "biome": { "type": "string" },
+              "terrain": { "type": "string" },
+              "elevationOrHorizon": { "type": "string" },
+              "perceptualEffect": { "type": "string" },
+              "ecologicalPressures": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            }
+          },
+          "internalTraits": {
+            "type": "object",
+            "required": ["sensoryPerception", "imaginationMode", "fearResponse", "timeAndPatience", "selfPerception"],
+            "properties": {
+              "sensoryPerception": { "type": "string" },
+              "imaginationMode": { "type": "string" },
+              "fearResponse": { "type": "string" },
+              "timeAndPatience": { "type": "string" },
+              "selfPerception": { "type": "string" },
+              "moralAwareness": { "type": "string" },
+              "axisPositions": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "enum": ["low", "middle", "high"]
+                }
+              }
+            }
+          },
+          "externalManifestations": {
+            "type": "object",
+            "required": ["postureAndMovement", "physicalTraits", "causalLinks"],
+            "properties": {
+              "postureAndMovement": { "type": "string" },
+              "physicalTraits": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "causalLinks": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["from", "to", "mechanism"],
+                  "properties": {
+                    "from": { "type": "string" },
+                    "to": { "type": "string" },
+                    "mechanism": { "type": "string" }
+                  }
+                }
+              }
+            }
+          },
+          "culture": {
+            "type": "object",
+            "required": ["socialRole", "ritualsOrArtifacts", "interSpeciesDynamic"],
+            "properties": {
+              "socialRole": { "type": "string" },
+              "ritualsOrArtifacts": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "interSpeciesDynamic": { "type": "string" }
+            }
+          },
+          "gunshotBehavior": {
+            "type": "object",
+            "properties": {
+              "primaryAction": { "type": "string" },
+              "reasoningFromConstraints": { "type": "string" },
+              "couldHaveFired": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

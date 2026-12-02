@@ -1,0 +1,106 @@
+{
+  "name": "Pantheon of Aethelgard",
+  "model": "dual-dichotomy",
+  "non_intervention_rule": "The Horizon God (the Third, Silent Arbiter) binds Sun and Moon to the firmament; they can touch the world only through champions and clerics.",
+  "idioms": [
+    "Clear as sunrise.",
+    "Iron is forged at full moon.",
+    "May sunset end this quarrel.",
+    "May the Waning Moon keep your secret."
+  ],
+  "deities": [
+    {
+      "name": "Solaria (Sun Goddess - Creation)",
+      "tier": "Greater Cosmic Dichotomy",
+      "sphere": "Creation, Action, and the Outer World",
+      "domains": [
+        "Life",
+        "Light",
+        "Nature",
+        "Order",
+        "Peace",
+        "Grave",
+        "War"
+      ],
+      "aspects": [
+        {
+          "name": "Sunrise (Beginning)",
+          "domains": [
+            "Life",
+            "Light",
+            "Nature"
+          ],
+          "worshippers": "Farmers, druids, parents, teachers, artists"
+        },
+        {
+          "name": "Zenith (Maintenance and Routine)",
+          "domains": [
+            "Order",
+            "Peace",
+            "Life",
+            "Light"
+          ],
+          "worshippers": "Healers, doctors, politicians, envoys"
+        },
+        {
+          "name": "Sunset (Ending and Termination)",
+          "domains": [
+            "Grave",
+            "Peace",
+            "War"
+          ],
+          "worshippers": "Undertakers, soldiers, generals, those who wish for oppression to end"
+        }
+      ],
+      "anchor": "The daytime sky and places of production",
+      "worship_motivation": "Creating, keeping order, and ending pain/war"
+    },
+    {
+      "name": "Lunaris (Moon God - Change)",
+      "tier": "Greater Cosmic Dichotomy",
+      "sphere": "Change, Transformation, and the Inner World",
+      "domains": [
+        "Twilight",
+        "Order",
+        "Grave",
+        "Arcana",
+        "Knowledge",
+        "Forge",
+        "Tempest",
+        "Trickery",
+        "Death"
+      ],
+      "aspects": [
+        {
+          "name": "Crescent / Waxing Moon (Transition and Psychopomp)",
+          "domains": [
+            "Twilight",
+            "Order",
+            "Grave"
+          ],
+          "worshippers": "Death priests, entrepreneurs, adventurers setting out anew"
+        },
+        {
+          "name": "Full Moon (Active Transformation)",
+          "domains": [
+            "Arcana",
+            "Knowledge",
+            "Forge",
+            "Tempest"
+          ],
+          "worshippers": "Wizards, academics, blacksmiths, sailors"
+        },
+        {
+          "name": "Waning Moon (End of Change and Darkness)",
+          "domains": [
+            "Trickery",
+            "Death"
+          ],
+          "worshippers": "Spies, necromancers, innkeepers, night workers"
+        }
+      ],
+      "anchor": "The night sky, dreams, tides, and moments of inner transformation",
+      "worship_motivation": "Knowledge, magic, craft, rites of passage, and secrecy"
+    }
+  ]
+}

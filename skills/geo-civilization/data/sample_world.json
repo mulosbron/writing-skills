@@ -1,0 +1,121 @@
+{
+  "world_name": "Anatolia-Aegean Analog (Sample World)",
+  "candidate_cities": [
+    {
+      "name": "RiverDelta",
+      "features": {
+        "fertile_soil": 9,
+        "fresh_water": 10,
+        "flat_arable_space": 9,
+        "religious_significance": 6,
+        "water_trade_access": 9,
+        "trade_junction": 8,
+        "defensibility": 5,
+        "luxury_or_ore_resources": 3,
+        "imperial_centrality": 7,
+        "is_fall_line": false,
+        "industrial_fuel_or_ore": 4,
+        "hydropower_or_energy_source": 6,
+        "rail_or_transit_hub": 8,
+        "existing_momentum": 9,
+        "institutional_trust_finance": 8,
+        "tech_infrastructure": 8,
+        "suburban_expansion_space": 8,
+        "strategic_rare_resource": 3,
+        "isolation_from_empires": 2
+      }
+    },
+    {
+      "name": "FallLinePass",
+      "features": {
+        "fertile_soil": 6,
+        "fresh_water": 9,
+        "flat_arable_space": 5,
+        "religious_significance": 4,
+        "water_trade_access": 8,
+        "trade_junction": 9,
+        "defensibility": 7,
+        "luxury_or_ore_resources": 6,
+        "imperial_centrality": 6,
+        "is_fall_line": true,
+        "industrial_fuel_or_ore": 8,
+        "hydropower_or_energy_source": 10,
+        "rail_or_transit_hub": 8,
+        "existing_momentum": 6,
+        "institutional_trust_finance": 5,
+        "tech_infrastructure": 6,
+        "suburban_expansion_space": 5,
+        "strategic_rare_resource": 4,
+        "isolation_from_empires": 5
+      }
+    },
+    {
+      "name": "CanyonHarbor",
+      "features": {
+        "fertile_soil": 3,
+        "fresh_water": 6,
+        "flat_arable_space": 2,
+        "religious_significance": 5,
+        "water_trade_access": 10,
+        "trade_junction": 8,
+        "defensibility": 9,
+        "luxury_or_ore_resources": 4,
+        "imperial_centrality": 3,
+        "is_fall_line": false,
+        "industrial_fuel_or_ore": 2,
+        "hydropower_or_energy_source": 3,
+        "rail_or_transit_hub": 5,
+        "existing_momentum": 7,
+        "institutional_trust_finance": 9,
+        "tech_infrastructure": 8,
+        "suburban_expansion_space": 3,
+        "strategic_rare_resource": 2,
+        "isolation_from_empires": 9
+      }
+    },
+    {
+      "name": "CoalValley",
+      "features": {
+        "fertile_soil": 2,
+        "fresh_water": 4,
+        "flat_arable_space": 3,
+        "religious_significance": 1,
+        "water_trade_access": 2,
+        "trade_junction": 3,
+        "defensibility": 4,
+        "luxury_or_ore_resources": 9,
+        "imperial_centrality": 2,
+        "is_fall_line": false,
+        "industrial_fuel_or_ore": 10,
+        "hydropower_or_energy_source": 7,
+        "rail_or_transit_hub": 7,
+        "existing_momentum": 3,
+        "institutional_trust_finance": 2,
+        "tech_infrastructure": 3,
+        "suburban_expansion_space": 4,
+        "strategic_rare_resource": 2,
+        "isolation_from_empires": 6
+      }
+    }
+  ],
+  "civilizations": [
+    {
+      "name": "Balanced Strait Confederation",
+      "geography_factors": ["Narrow sea strait", "Fertile back valley", "Sheltering mountain range"],
+      "technology_enablers": ["Advanced galley and sail technology", "Terrace irrigation aqueducts"],
+      "institutions": ["Merchant senate", "Coastal customs law", "Flexible mountain infantry units"],
+      "ideologies_or_religions": ["Legitimacy as protectors of sea and trade", "Multicultural harbor tolerance"],
+      "historical_contingencies": ["Won tax exemption during the neighboring empire's civil war"],
+      "external_interactions": ["Horse/grain trade with inland steppe tribes", "Overseas colony network"]
+    },
+    {
+      "name": "Overly Deterministic Desert Kingdom (Test Case)",
+      "geography_factors": ["Gold mines", "Oasis chain", "Natural desert shield"],
+      "technology_enablers": [],
+      "institutions": [],
+      "ideologies_or_religions": [],
+      "historical_contingencies": [],
+      "external_interactions": []
+    }
+  ]
+}

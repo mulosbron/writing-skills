@@ -1,0 +1,36 @@
+{
+  "name": "Toranism",
+  "environment": "rainforest",
+  "corpse_strategy": "destroy",
+  "funerary_ritual": "Cremation (Purification by Fire)",
+  "afterlife_belief": "The soul parts from the body by fire and leaves the physical realm; return to the body is a curse.",
+  "theism": "polytheistic",
+  "worship_structure": "formal",
+  "worship_detail": "An organized 'fourth power' independent of the state but rich, lobbying, and with its own orders.",
+  "involvement": "indirect",
+  "involvement_detail": "Miracles, prophecies, and clerical powers are felt, but the gods do not descend physically.",
+  "intuitive_philosophy": "Death is permanent and fire cleanses corruption.",
+  "reflective_philosophy": "The body is a temporary shell; binding the soul to it is treason against the cosmic order.",
+  "virtues": [
+    "Purity",
+    "Renunciation",
+    "Vigilance"
+  ],
+  "sins": [
+    "Necromancy",
+    "Hiding a Corpse",
+    "Condoning Corruption"
+  ],
+  "codified_laws": [
+    "Every dead body must be ritually burned before sunset.",
+    "Raising the dead or working magic on a corpse is the gravest capital crime."
+  ],
+  "sociological_trends": {
+    "behavior_control": "Medium-Low (individual choice of god)",
+    "tolerance": "High (diversity is natural)",
+    "militarization": "Medium (temple/region focused)",
+    "empire_spread": "Slow (hard to keep large empires in one ideology)",
+    "internal_conflict": "Competition between temples for political influence and patronage"
+  },
+  "founding_myth_seed": "(In the rainforest ecosystem) An elder who refused to burn a loved one's body destroyed the whole village when the corpse rose on the third day."
+}

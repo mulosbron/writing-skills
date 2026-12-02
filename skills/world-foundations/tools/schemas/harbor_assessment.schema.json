@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HarborAssessment",
+  "type": "object",
+  "required": ["port_name", "natural_type", "deep", "open_maneuvering", "safe_from_rocks", "sheltered", "trade_route_access"],
+  "properties": {
+    "port_name": {"type": "string"},
+    "natural_type": {"type": "string", "enum": ["fjord", "estuary", "ria", "coastal_lagoon", "strait", "bay", "river_port", "artificial"]},
+    "deep": {"type": "integer", "minimum": 0, "maximum": 10},
+    "open_maneuvering": {"type": "integer", "minimum": 0, "maximum": 10},
+    "safe_from_rocks": {"type": "integer", "minimum": 0, "maximum": 10},
+    "sheltered": {"type": "integer", "minimum": 0, "maximum": 10},
+    "trade_route_access": {"type": "integer", "minimum": 0, "maximum": 10},
+    "is_choke_point": {"type": "boolean"},
+    "ice_free_winter": {"type": "boolean"},
+    "low_tidal_range": {"type": "boolean"},
+    "flattish_livable_hinterland": {"type": "boolean"},
+    "defenses": {"type": "array", "items": {"type": "string"}}
+  }
+}

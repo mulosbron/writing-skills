@@ -1,0 +1,39 @@
+{
+  "name": "The Ash Seal and Market Talismancy",
+  "hardness": "hybrid",
+  "solves_major_climax": true,
+  "rules_foreshadowed_in_text": true,
+  "limitation_types": [
+    "resource_dependence",
+    "binding_agreement",
+    "cultural_legal"
+  ],
+  "costs": [
+    "Volcanic ash and beeswax consumed for each seal",
+    "A debt of mutual favors to the contracted spirit"
+  ],
+  "unrelated_power_branches": 2,
+  "creative_applications": [
+    "A lead justice tablet for goods stolen in the marketplace",
+    "A collective protective inscription on the city gate under siege",
+    "Tracking by following a trail of smoke through a sealed cellar"
+  ],
+  "triangle_of_story": {
+    "hard_choice": "Breaking the temple ban during famine to make an unlicensed midwife's talisman",
+    "character_growth": "From selfish scribe's apprentice to mediator defending the neighborhood",
+    "interpersonal_conflict": "A fight over legitimacy between official temple priests and independent artisans",
+    "societal_impact": "The same healing ritual counts as a blessing in the temple and forbidden witchcraft in the village",
+    "unique_set_pieces": "A rooftop chase on a stormy night as the rain washes the seals away"
+  },
+  "level_10_mentor_or_antagonist_shown": true,
+  "world_countermeasures": [
+    "Breaking an ash seal by sprinkling salt water",
+    "Counter-suit texts that void a spirit contract"
+  ],
+  "anthropological_pillars": {
+    "mundane_use": true,
+    "distributed_expertise": true,
+    "relational_power": true,
+    "social_morality": true
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Veth",
+  "habitat": "Deep subterranean limestone caverns",
+  "avg_lifespan_years": 40,
+  "magic_type": "none",
+  "external_stereotype": "Surface dwellers stereotype Veth as cold, secretive, war-drum tapping tunnel-dwellers.",
+  "factions": [
+    "Precision Councils (prioritize zero ambiguity, strict acoustic protocols, defensive walls)",
+    "Scout Orders (venerate voluntary risk-taking, exploration, and chosen sacrifice)"
+  ],
+  "cultural_transcendence": [
+    "Polyrhythmic architectural acoustics competitions held in resonant cathedral-caverns",
+    "Philosophical debate between Determinist Tappers and Improvisational Resonators over artistic ambiguity"
+  ],
+  "traits": [
+    {
+      "name": "Blindness with Precision Echolocation & Floor-Vibration Feelers",
+      "gives": "Millisecond 3D acoustic room mapping and long-distance ground tremor reading",
+      "costs": "Complete visual blindness; loud echolocation alerts subterranean predators",
+      "unique_experience": "Reality is a living symphony of vibrations; absolute silence feels like cosmic terror",
+      "woac": {
+        "want": "Navigate dark predator-rich tunnels safely as a group",
+        "obstacle": "Zero light and loud echolocation broadcasts position to apex predators",
+        "action": "Develop low-frequency stone-tapping micro-vibration rhythms read through feelers",
+        "consequence": "Communication becomes physical and rhythmic through stone floors"
+      },
+      "layers": {
+        "survival": "Coordinated group travel using floor-tapped danger and gathering signals",
+        "power": "Most articulate, precise tappers hold leadership over stronger or older individuals",
+        "values": "Clarity and precision are survival virtues; ambiguity is morally dangerous",
+        "worldview": "Living stone hums with meaning; The Great Silence is cosmic death",
+        "expression": "Percussive music, rhythmic poetry, and resonance-engineered sacred chambers"
+      }
+    },
+    {
+      "name": "Ultra-Slow Reproduction (1 Offspring per Pair per Decade)",
+      "gives": "Intense parental investment and tight-knit survival knowledge transfer",
+      "costs": "Population cannot recover from mass casualties, plagues, or cave-ins",
+      "unique_experience": "Every individual life carries existential demographic weight",
+      "woac": {
+        "want": "Protect irreplaceable population numbers from extinction",
+        "obstacle": "Tunnel navigation still requires scouts who emit sound and absorb lethal risk",
+        "action": "Ritualize a caste of voluntary scouts who freely choose the high-risk role",
+        "consequence": "Chosen sacrifice becomes sacred while coercion becomes the ultimate taboo"
+      },
+      "layers": {
+        "survival": "Dedicated volunteer scout corps absorbs predator ambush risk",
+        "power": "Scout Orders rival Precision Councils in moral prestige",
+        "values": "Voluntary bravery vs. disciplined collective safety",
+        "worldview": "Ancestral echoes live on in the stone paths scouts opened",
+        "expression": "Memorial chimes carved into newly mapped tunnels"
+      }
+    },
+    {
+      "name": "Short 40-Year Lifespan",
+      "gives": "Fast metabolic tempo and rapid generational adaptation",
+      "costs": "Compressed window to master complex tap-dialects and pass down history",
+      "unique_experience": "Urgent, high-tempo relationship with time and memory",
+      "woac": {
+        "want": "Preserve technical and historical knowledge across brief lives",
+        "obstacle": "Short lifespans risk losing complex tunnel maps between generations",
+        "action": "Carve tactile rhythmic grooves directly into cavern walls as readable stone-records",
+        "consequence": "Cities literally double as tactile libraries passed down through centuries"
+      },
+      "layers": {
+        "survival": "Permanent tactile map-corridors prevent groups from getting lost",
+        "power": "Wall-carver archivists control historical memory",
+        "values": "Urgency, directness, and leaving lasting marks in stone",
+        "worldview": "Life is a brief strike on a resonant bell",
+        "expression": "Relief-carved acoustic murals read by touch and vibration"
+      }
+    }
+  ],
+  "five_forces": {
+    "environment": "Dark subterranean stone network where sound carries far and silence means void.",
+    "power": "Articulate precision tappers lead civic councils; Scout Orders hold moral veto.",
+    "belief": "The Humming Stone is life; The Great Silence is the devouring void.",
+    "exchange": "Surface humans misread Veth greeting taps as aggressive war drums and lack of eye contact as deceit, forcing a pidgin tap-vocal language and a mutually distrusted broker class.",
+    "legacy": "Tactile carved wall-grooves preserve exact rhythms, balancing short individual lives with rigid ancestral records."
+  }
+}

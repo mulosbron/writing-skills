@@ -1,0 +1,57 @@
+{
+  "name": "mythos-religion",
+  "version": "1.0.0",
+  "description": "Comprehensive worldbuilding skillset, reference library, templates, and Python CLI tools for designing religions, pantheons, mythology, deities, and urban legends.",
+  "language": "en",
+  "requirements": {
+    "python": ">=3.9",
+    "external_packages": []
+  },
+  "skills": [
+    {
+      "name": "pantheon-architect",
+      "path": "pantheon-architect",
+      "script": "pantheon-architect/scripts/pantheon_generator.py",
+      "focus": "Pantheon hierarchies (3-6-9 Pyramid, Dual-God Dichotomy, Animistic Kami), 4-aspect Diamond model, RPG domain coverage, anti-bloat design"
+    },
+    {
+      "name": "religion-sociology-builder",
+      "path": "religion-sociology-builder",
+      "script": "religion-sociology-builder/scripts/religion_builder.py",
+      "focus": "Intuitive vs reflective philosophies, virtues/sins codified into law, funerary ecology (preserve/destroy/recycle), theism types, institutional worship, divine involvement"
+    },
+    {
+      "name": "deity-cosmology-writer",
+      "path": "deity-cosmology-writer",
+      "script": "deity-cosmology-writer/scripts/contrivance_auditor.py",
+      "focus": "Deity ontologies (Originators, Cosmic Horror, Nature/Animism, Belief-Sustained, Superheroes), power tiers, consequences of god death, non-intervention rules, plot contrivance auditing"
+    },
+    {
+      "name": "urban-legend-forger",
+      "path": "urban-legend-forger",
+      "script": "urban-legend-forger/scripts/legend_forger.py",
+      "focus": "Minimally counterintuitive folklore, cryptids, unmapped geography, historical prejudice/taboo lens, unfalsifiable gaps, cultural mutation, positive urban myths"
+    },
+    {
+      "name": "mythic-liturgy-crafter",
+      "path": "mythic-liturgy-crafter",
+      "script": "mythic-liturgy-crafter/scripts/liturgy_roller.py",
+      "focus": "Poetic mythology beyond domain checklists, d6/d12 mask and imagery prompts, in-world chants, proverbs, drinking songs, idioms/oaths, compact player handouts"
+    }
+  ],
+  "unified_cli": "tools/mythos_cli.py",
+  "schemas": [
+    "tools/schemas/pantheon.schema.json",
+    "tools/schemas/religion.schema.json",
+    "tools/schemas/urban_legend.schema.json"
+  ],
+  "source_videos": [
+    "https://www.youtube.com/watch?v=Nle8g_4G4GE",
+    "https://www.youtube.com/watch?v=05dtxlGri64",
+    "https://www.youtube.com/watch?v=mgHdx3KlnG4",
+    "https://www.youtube.com/watch?v=1AwT2GC2pe4",
+    "https://www.youtube.com/watch?v=uvEUXSP_v3E",
+    "https://www.youtube.com/watch?v=eJNmDQXUsZs",
+    "https://www.youtube.com/watch?v=FL9H0q6ZyAI"
+  ]
+}

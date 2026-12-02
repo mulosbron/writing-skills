@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "toolset_name": "geo_civilization_tools",
+  "description": "LLM / MCP compatible tool definitions for geographic civilization, mountain systems, city placement, empire simulation, and modern urban cartography.",
+  "tools": [
+    {
+      "name": "simulate_empire_borders",
+      "script": "scripts/empire_simulator.py",
+      "description": "Simulates land and sea empire borders with travel cost, shallow-water fisheries, incoming trade connections, water discount, agriculture/trade weight, and evolutionary (+10%/-10%) terrain specialization.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "generations": { "type": "integer", "default": 20, "description": "Number of evolutionary mutation generations" },
+          "incoming_trades": { "type": "integer", "default": 3, "description": "How many cheapest cities each city buys from" },
+          "water_discount": { "type": "number", "default": 0.45, "description": "Water crossing cost factor on trade routes (0.1-1.0)" },
+          "power_weight": { "type": "number", "default": 0.45, "description": "Raw travel cost vs total power weight" },
+          "attacker_bonus": { "type": "number", "default": 0.20, "description": "Bonus for a large attacking empire" },
+          "trade_weight": { "type": "number", "default": 0.50, "description": "Power balance between agriculture (0.0) and trade (1.0)" },
+          "seed": { "type": "integer", "default": 42 }
+        }
+      }
+    },
+    {
+      "name": "score_multi_era_city_sites",
+      "script": "scripts/city_placement_scorer.py",
+      "description": "Scores candidate city sites across 5 eras (Ancient, Pre-Industrial, Industrial, Post-Industrial, Future), fall lines, city-state viability, momentum, and ghost town risk.",
+      "parameters": {
+        "type": "object",
+        "required": ["input"],
+        "properties": {
+          "input": { "type": "string", "description": "Path to a JSON file with candidate city features" }
+        }
+      }
+    },
+    {
+      "name": "calculate_urban_blocks_and_services",
+      "script": "scripts/urban_block_calculator.py",
+      "description": "Estimates population from residential blocks on a modern city map, thermal density color, and primary school (<=500m), hospital, barracks, and park needs; checks downwind/downstream industry rules.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "blocks": { "type": "integer", "default": 400 },
+          "density": { "type": "string", "enum": ["low", "medium", "high"], "default": "medium" },
+          "avg_floors": { "type": "number", "default": 3.5 },
+          "industry_downwind": { "type": "boolean", "default": true },
+          "industry_downstream": { "type": "boolean", "default": true },
+          "has_diagonals": { "type": "boolean", "default": true }
+        }
+      }
+    },
+    {
+      "name": "generate_mountain_region_profile",
+      "script": "scripts/mountain_region_generator.py",
+      "description": "Generates vertical climate belts, natural hazards, mining/settlement economy, mountain warfare logistics, and sacred mountain mythology from tectonic formation, latitude, aridity, and culture archetype.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "formation": { "type": "string", "enum": ["collision", "subduction", "microplates", "suture", "magmatic_uplift", "hotspot"], "default": "subduction" },
+          "latitude": { "type": "string", "enum": ["tropical", "temperate", "polar"], "default": "temperate" },
+          "arid": { "type": "boolean", "default": false },
+          "culture": { "type": "string", "enum": ["fragmented_refuge", "vertical_empire", "crossroads_plateau"], "default": "vertical_empire" }
+        }
+      }
+    },
+    {
+      "name": "audit_geographic_determinism",
+      "script": "scripts/determinism_auditor.py",
+      "description": "Audits a civilization design for the chicken-and-egg test, institutional agency, ideology, contingency, and interconnectivity, and reports a determinism risk score.",
+      "parameters": {
+        "type": "object",
+        "required": ["input"],
+        "properties": {
+          "input": { "type": "string", "description": "Path to the civilization JSON file" }
+        }
+      }
+    }
+  ]
+}

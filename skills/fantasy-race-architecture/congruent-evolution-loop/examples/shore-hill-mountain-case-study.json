@@ -1,0 +1,230 @@
+{
+  "worldName": "Shore, Hill, and Mountain (Canonical Case Study)",
+  "sourceReference": "https://www.youtube.com/watch?v=R3_scuMyqUg",
+  "incitingCrisis": {
+    "prompt": "The mountain Circles march down to the sea in their booming godly parade. Triangles are hidden among the whispering Squares. The drums fall silent. Someone fires a gun. Who stays? Who flees? Who fired it?",
+    "constraints": [
+      "Guns are lethal and immediately signal established danger.",
+      "Circles rely on a thousand-year illusion of godhood (stilts, masks, silk trains, drums) to reap harvests.",
+      "Squares perceive themselves as small despite being physically the largest.",
+      "Triangles have a fear response that drives them toward danger and have consciously chosen to act as warrior-protectors."
+    ]
+  },
+  "balanceAxes": [
+    {
+      "id": "visual_brightness",
+      "name": "Visual Luminance Perception",
+      "lowPole": "Sees everything as dark",
+      "middleBaseline": "Sees the real world",
+      "highPole": "Sees everything as visibly brighter"
+    },
+    {
+      "id": "imagination",
+      "name": "Imagination & Mind-Eye Link",
+      "lowPole": "Lacks imagination",
+      "middleBaseline": "Imagines as humans do",
+      "highPole": "Imagines concretely in perceived space"
+    },
+    {
+      "id": "scale_self_perception",
+      "name": "Spatial Self-Perception",
+      "lowPole": "Perceives self as small beneath hills and mountains",
+      "middleBaseline": "Balanced between low shore and high peak",
+      "highPole": "Perceives self as tall and above the rest"
+    },
+    {
+      "id": "fear_response",
+      "name": "Instinctive Fear Response",
+      "lowPole": "Retreats / cowers under perceived authority",
+      "middleBaseline": "Defensive posturing / theatrical deterrence",
+      "highPole": "Charges toward danger like smothering a fire with a blanket"
+    }
+  ],
+  "species": [
+    {
+      "id": "squares",
+      "name": "The Squares (Shore Folk)",
+      "roleInBalance": "low-extreme",
+      "environment": {
+        "biome": "Low coastal shore and valleys",
+        "terrain": "Soft, loose shifting sand",
+        "elevationOrHorizon": "Lowest elevation, constantly looking upward at hills and mountains",
+        "perceptualEffect": "Looking up at towering hills and peaks embeds an innate perception of themselves as small.",
+        "ecologicalPressures": [
+          "Soft sand does not carry weight easily; every step demands deliberate power.",
+          "Coastal valleys sit along the harvest-collection route of the mountain Circles."
+        ]
+      },
+      "internalTraits": {
+        "sensoryPerception": "Sees the world darker and looming overhead; horizon always rises above them.",
+        "imaginationMode": "Grounded, low-abstraction imagination—struggles to envision toppling perceived gods without outside catalysts.",
+        "fearResponse": "Submissive hesitation under booming spectacle, though capable of quiet collective whispering.",
+        "timeAndPatience": "Enduring, heavy, methodical patience shaped by traversing loose earth.",
+        "selfPerception": "Perceives themselves as small and weak despite immense physical stature.",
+        "moralAwareness": "Deferred to perceived higher powers until awakened by the Triangles.",
+        "axisPositions": {
+          "visual_brightness": "low",
+          "imagination": "low",
+          "scale_self_perception": "low",
+          "fear_response": "low"
+        }
+      },
+      "externalManifestations": {
+        "postureAndMovement": "Heavy, purposeful stride pushing deliberately through loose earth; hunched or deferential gaze upward.",
+        "physicalTraits": [
+          "Physically the largest and strongest of the three races",
+          "Dense lower-body musculature adapted to loose coastal sands"
+        ],
+        "causalLinks": [
+          {
+            "from": "Soft loose shore sand",
+            "to": "Largest physical build and strength",
+            "mechanism": "Not carried on the back of firm earth; must move through loose sand with continuous physical force."
+          },
+          {
+            "from": "Low valley elevation looking up at peaks",
+            "to": "Internalized smallness",
+            "mechanism": "Perceptual horizon embeds humility into their innate self-image."
+          }
+        ]
+      },
+      "culture": {
+        "socialRole": "Harvesters and laborers of the coastal valleys",
+        "ritualsOrArtifacts": [
+          "Tribute harvests prepared for the descending parades",
+          "Whispered assemblies when hidden Triangles arrive"
+        ],
+        "interSpeciesDynamic": "Exploited by the mountain Circles' millennium-long godly charade; quietly sheltered and galvanized by the hill Triangles."
+      },
+      "gunshotBehavior": {
+        "primaryAction": "Freeze or scatter initially from ingrained smallness, then realize their own physical scale as the godly illusion fractures.",
+        "reasoningFromConstraints": "Internalized smallness suppresses immediate rebellion, yet their proximity to the Triangles and whispering signals a tipping point.",
+        "couldHaveFired": false
+      }
+    },
+    {
+      "id": "triangles",
+      "name": "The Triangles (Hill Protectors)",
+      "roleInBalance": "baseline-middle",
+      "environment": {
+        "biome": "Firm wooded hilltops",
+        "terrain": "Solid, firm ground under huge fruit-bearing trees",
+        "elevationOrHorizon": "Middle state—neither withdrawn at the peaks nor dwarfed in the valleys",
+        "perceptualEffect": "Sees the real world clearly without summit detachment or valley subservience.",
+        "ecologicalPressures": [
+          "Abundant huge trees provide easy reach without needing long limbs.",
+          "Firm footing supports agile, disciplined martial movement."
+        ]
+      },
+      "internalTraits": {
+        "sensoryPerception": "Sees the real world with balanced clarity.",
+        "imaginationMode": "Balanced human-like imagination capable of tactical foresight.",
+        "fearResponse": "Fear drives them directly toward established danger, like smothering a fire with a blanket.",
+        "timeAndPatience": "Alert, decisive, and disciplined.",
+        "selfPerception": "Balanced awareness of both their small stature and their moral agency.",
+        "moralAwareness": "Acute moral self-awareness beyond mankind's—they know they are not born good or evil and must consciously choose good.",
+        "axisPositions": {
+          "visual_brightness": "middle",
+          "imagination": "middle",
+          "scale_self_perception": "middle",
+          "fear_response": "high"
+        }
+      },
+      "externalManifestations": {
+        "postureAndMovement": "Compact, coiled, forward-leaning readiness; unhesitating advance toward loud threats.",
+        "physicalTraits": [
+          "Physically the smallest of the three races",
+          "Shorter arms adapted to abundant low-hanging hilltop trees"
+        ],
+        "causalLinks": [
+          {
+            "from": "Huge abundant hilltop trees",
+            "to": "Smallest stature and shorter arms",
+            "mechanism": "No evolutionary pressure for long reach or heavy sand-plowing mass."
+          },
+          {
+            "from": "Fear-charge instinct + conscious moral choice",
+            "to": "Disciplined warrior-protector culture",
+            "mechanism": "Culture channels rash danger-charging into organized warfare and protection of the shore folk."
+          }
+        ]
+      },
+      "culture": {
+        "socialRole": "Legendary warriors and self-appointed protectors of the shore Squares",
+        "ritualsOrArtifacts": [
+          "Martial training disciplines to harness fear-charging",
+          "Infiltration cloaks worn when mingling among the shore Squares"
+        ],
+        "interSpeciesDynamic": "Disturb the mountain Circles (who avoid the hilltops); actively stand among the Squares to expose the Circles' fraud."
+      },
+      "gunshotBehavior": {
+        "primaryAction": "Stay and surge directly toward the gunshot to neutralize the threat and shield the Squares.",
+        "reasoningFromConstraints": "Fear drives them toward established danger, and their warrior-protector ethos turns that reflex into decisive frontline action.",
+        "couldHaveFired": true
+      }
+    },
+    {
+      "id": "circles",
+      "name": "The Circles (Mountain Pretenders)",
+      "roleInBalance": "high-extreme",
+      "environment": {
+        "biome": "High rocky mountain peaks",
+        "terrain": "Jagged, rocky high-altitude ridges",
+        "elevationOrHorizon": "Highest elevation looking down on everything below as tiny",
+        "perceptualEffect": "Looking down from summits embeds a permanent perception of being tall, elevated, and above all others.",
+        "ecologicalPressures": [
+          "Sparse rocky peaks cannot sustain large harvests without extracting tribute from coastal valleys.",
+          "Fragile actual stature compared to the massive shore Squares requires theatrical concealment."
+        ]
+      },
+      "internalTraits": {
+        "sensoryPerception": "Sees the world visibly brighter and more stark from high altitude.",
+        "imaginationMode": "Concrete, theatrical imagination—masters of staging grand illusions.",
+        "fearResponse": "Mask-and-intimidate until the illusion cracks, then retreat back to high rocky sanctuaries.",
+        "timeAndPatience": "Millennium-scale dynastic arrogance, easily rattled by stubborn defiance.",
+        "selfPerception": "Innate sense of being tall and godlike above the valley folk.",
+        "moralAwareness": "Detached, extractive entitlement justified by elevation.",
+        "axisPositions": {
+          "visual_brightness": "high",
+          "imagination": "high",
+          "scale_self_perception": "high",
+          "fear_response": "middle"
+        }
+      },
+      "externalManifestations": {
+        "postureAndMovement": "Exaggerated, towering ceremonial gait artificially elevated on extensions, booming in lockstep to drums.",
+        "physicalTraits": [
+          "Medium/lean mountain build disguised beneath artificial height",
+          "High-altitude balance adapted to rocky ridges"
+        ],
+        "causalLinks": [
+          {
+            "from": "Sparse rocky peaks + innate godlike self-perception",
+            "to": "Stilts, godly masks, flowing silk trains, and booming drums",
+            "mechanism": "Must disguise their true height to maintain the millennium-old godly charade and secure coastal harvests."
+          },
+          {
+            "from": "Disturbance by stubborn hilltop Triangles",
+            "to": "Valley-only parade routes",
+            "mechanism": "Stick strictly to the valleys and avoid hilltops when marching to the sea."
+          }
+        ]
+      },
+      "culture": {
+        "socialRole": "Self-styled mountain gods extracting coastal harvests",
+        "ritualsOrArtifacts": [
+          "Height extensions (stilts)",
+          "Godly masks",
+          "Long flowing silk trains",
+          "Booming parade drums"
+        ],
+        "interSpeciesDynamic": "Rule the Squares through terrifying spectacle while nervously avoiding the hilltop Triangles."
+      },
+      "gunshotBehavior": {
+        "primaryAction": "Flee or panic once the booming silence breaks and their fragile stilt-and-mask illusion is threatened—or fire first in desperation to restore terror.",
+        "reasoningFromConstraints": "Their power is entirely theatrical; real lethal danger among whispering Squares and present Triangles exposes their disguised height.",
+        "couldHaveFired": true
+      }
+    }
+  ]
+}

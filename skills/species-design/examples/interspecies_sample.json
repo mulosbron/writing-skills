@@ -1,0 +1,17 @@
+{
+  "setting_era": "medieval",
+  "medium": "novel",
+  "interbreeding_model": "asymmetric_trait",
+  "species_a": {
+    "name": "Veth (Subterranean Echolocators)",
+    "population": 120000,
+    "core_resources": ["deep_minerals", "subterranean_fungi", "acoustic_caverns"],
+    "communication_channels": ["floor_vibration", "echolocation"]
+  },
+  "species_b": {
+    "name": "Surface Humans",
+    "population": 1500000,
+    "core_resources": ["arable_farmland", "surface_timber", "deep_minerals"],
+    "communication_channels": ["vocal_speech", "facial_expression"]
+  }
+}

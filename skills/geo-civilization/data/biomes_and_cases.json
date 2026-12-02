@@ -1,0 +1,61 @@
+{
+  "framework": "Problems - Opportunities - Interconnectivity",
+  "biomes": [
+    {
+      "id": "river_valleys",
+      "name": "Great River Valleys",
+      "problems": ["Floods", "Drought", "Conflicts over water sharing"],
+      "opportunities": ["High farm yields", "Transport and trade corridor", "Primate city growth"],
+      "institutional_responses": ["Irrigation canals and dams", "Organized labor and central bureaucracy", "Legitimacy from leaders who solve environmental crises"],
+      "historical_cases": ["Egypt (Nile - regular floods, conservative monarchy)", "Mesopotamia (Uruk - primate city)", "Yellow River (Xia/Yu the Engineer)", "Indus Valley", "Sahel"]
+    },
+    {
+      "id": "deserts_shrublands",
+      "name": "Deserts and Shrublands",
+      "problems": ["Low biomass", "Water scarcity", "Deadly travel"],
+      "opportunities": ["Trade control at oasis and well chokepoints", "Rare minerals (salt, gold)", "Bridge between different cultural basins"],
+      "institutional_responses": ["Caravan networks", "Food-importing mining towns (Taghaza)", "City-tribe symbiosis and supra-tribal religions"],
+      "historical_cases": ["Kanem-Bornu (Lake Chad)", "Taghaza (Ibn Battuta)", "Mecca/Quraysh"]
+    },
+    {
+      "id": "grasslands_plains",
+      "name": "Grasslands and Plains",
+      "problems": ["Lack of natural borders", "Soil exhaustion", "Exposure to invasion"],
+      "opportunities": ["Fast land/mounted movement", "Large farming area", "State formation through river trade"],
+      "institutional_responses": ["Crop rotation and fertilization", "Buffer-zone expansionism", "Ideologies of unity/harmony (Confucianism, EU)", "Urban collapse and return to villages (Cahokia)"],
+      "historical_cases": ["Mongols", "Cahokia", "North China Plain", "North European Plain", "Kievan Rus and Russia"]
+    },
+    {
+      "id": "forests_taiga",
+      "name": "Forests and Taiga",
+      "problems": ["Acidic/infertile taiga soil", "Long snowy winters", "Deforestation risk"],
+      "opportunities": ["Timber (ships and buildings)", "Winter sled routes", "Natural ambush and narrow-pass defense"],
+      "institutional_responses": ["Storage economy", "Sustainability rituals (Yurok, Mencius)", "Seafaring and raiding (Vikings)"],
+      "historical_cases": ["Lebanon Cedar Forests", "Scandinavia / Vikings", "Baltic Trade"]
+    },
+    {
+      "id": "rainforests",
+      "name": "Rainforests",
+      "problems": ["Fast nutrient cycling (poor soil)", "Excess water/floods or surface water scarcity"],
+      "opportunities": ["High biomass, fish, and forest gardening"],
+      "institutional_responses": ["Slash-and-burn and wetland farming", "Giant reservoir and canal systems (Angkor)", "Cenotes and rain cisterns (Maya)"],
+      "historical_cases": ["Khmer Empire (Cambodia)", "Maya (Yucatan)", "Amazon remains", "Pacific Northwest"]
+    },
+    {
+      "id": "mountains",
+      "name": "Mountains and High Plateaus",
+      "problems": ["Steep terrain", "Limited arable land", "Glacial floods, avalanches, earthquakes", "Difficult logistics"],
+      "opportunities": ["Vertical climate diversity", "Ore veins", "Natural defense and refuge", "River sources"],
+      "institutional_responses": ["Terracing and aqueducts", "Compulsory labor tax (Inca mita)", "Road/bridge and courier network", "Transhumance"],
+      "historical_cases": ["Incas and Tiwanaku", "Tibetan Empire", "Iranian Plateau (Elam/Medes/Achaemenid)", "Ethiopia (Aksum)", "Greek Poleis"]
+    },
+    {
+      "id": "oceans_islands",
+      "name": "Seas, Islands, and Straits",
+      "problems": ["Limited land and farming area", "Open-sea danger"],
+      "opportunities": ["High interconnectivity", "Strait tolls and resupply islands", "Long-distance trade and colonization"],
+      "institutional_responses": ["Strong navy", "Merchant oligarchies (Venice)", "Cosmopolitan gateway ports (Swahili)"],
+      "historical_cases": ["Venice", "Carthage", "Byzantium", "Malacca", "Polynesia", "Portugal/Spain"]
+    }
+  ]
+}

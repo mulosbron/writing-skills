@@ -1,0 +1,102 @@
+{
+  "name": "culture-building",
+  "version": "1.0.0",
+  "language": "en",
+  "description": "Modular skills, CLI scripts, LLM tools (OpenAI/MCP), and templates for building Culture, Society, Politics, Invention, Cuisine, and Deep History, extracted from 12 worldbuilding lessons.",
+  "skills": [
+    {
+      "name": "culture-causality-engine",
+      "path": "culture-causality-engine/SKILL.md",
+      "references": [
+        "culture-causality-engine/references/env-to-6-layers.md",
+        "culture-causality-engine/references/naming-and-ideals.md"
+      ],
+      "source_videos": [
+        "cqwyZvALw_w",
+        "wjHb_YJUQGs",
+        "FA3m23iwXh4",
+        "Dc1AoENHCWg",
+        "Op8qycOR3Zk"
+      ]
+    },
+    {
+      "name": "society-class-and-mobility",
+      "path": "society-class-and-mobility/SKILL.md",
+      "references": [
+        "society-class-and-mobility/references/mobility-paths.md",
+        "society-class-and-mobility/references/weber-caste-class.md"
+      ],
+      "source_videos": [
+        "3VuLWiCVyzM",
+        "Jr18Q0Cug_w"
+      ]
+    },
+    {
+      "name": "politics-and-institutions",
+      "path": "politics-and-institutions/SKILL.md",
+      "references": [
+        "politics-and-institutions/references/institution-checklist.md"
+      ],
+      "source_videos": [
+        "LO4elPbvH5Q"
+      ]
+    },
+    {
+      "name": "invention-and-tech-loop",
+      "path": "invention-and-tech-loop/SKILL.md",
+      "references": [
+        "invention-and-tech-loop/references/seven-step-loop.md"
+      ],
+      "source_videos": [
+        "yk3At2Akg5M"
+      ]
+    },
+    {
+      "name": "culinary-and-material-life",
+      "path": "culinary-and-material-life/SKILL.md",
+      "references": [
+        "culinary-and-material-life/references/culinary-matrix.md"
+      ],
+      "source_videos": [
+        "Z15UopTSZEY",
+        "FA3m23iwXh4"
+      ]
+    },
+    {
+      "name": "deep-history-and-precursors",
+      "path": "deep-history-and-precursors/SKILL.md",
+      "references": [
+        "deep-history-and-precursors/references/precursor-archetypes.md"
+      ],
+      "source_videos": [
+        "h0hgSIxiZyg",
+        "N_IP7WEhzyU"
+      ]
+    }
+  ],
+  "scripts": [
+    "scripts/wb_cli.py",
+    "scripts/woac_engine.py",
+    "scripts/env_culture_sim.py",
+    "scripts/class_mobility_matrix.py",
+    "scripts/invention_loop_builder.py",
+    "scripts/culinary_generator.py",
+    "scripts/precursor_architect.py",
+    "scripts/validate_world.py"
+  ],
+  "tools": [
+    "tools/openai_tools.json",
+    "tools/mcp_tool_definitions.json",
+    "tools/prompt_chains.md"
+  ],
+  "templates": [
+    "templates/culture_bible_template.md",
+    "templates/class_and_politics_sheet.md",
+    "templates/invention_worksheet.md",
+    "templates/history_precursor_sheet.md",
+    "templates/world_schema.json"
+  ],
+  "examples": [
+    "examples/example_world.json"
+  ]
+}

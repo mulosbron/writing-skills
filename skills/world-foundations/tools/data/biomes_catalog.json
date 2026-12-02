@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "title": "Worldbuilding Biomes Catalog",
+    "version": "1.0.0",
+    "sources": [
+      "https://www.youtube.com/watch?v=5lCbxMZJ4zA",
+      "https://www.youtube.com/watch?v=Nr5nc3KH0Dk",
+      "https://www.youtube.com/watch?v=AkMeBpTw1Rc"
+    ]
+  },
+  "biomes": [
+    {
+      "id": "tropical_rainforest",
+      "name": "Tropical Rainforest",
+      "koppen_code": "Af",
+      "latitude_band": "0-10 deg N/S (lowlands)",
+      "temperature": "Hot year-round",
+      "precipitation": "Very high (2000-10000 mm/yr), ITCZ rain belt",
+      "elevation": "Lowland",
+      "characteristics": "Dense tall canopy, little underbrush, poor soil quality, extremely high biodiversity.",
+      "placement_notes": "Centers in equatorial interiors; shifted windward by mountain rain shadows; expanded poleward by warm currents and onshore winds; reduced by cold currents.",
+      "culture_hooks": "Riverine civilizations, spice/rare flora harvesting, canopy-adapted settlements."
+    },
+    {
+      "id": "tropical_monsoon",
+      "name": "Tropical Monsoon",
+      "koppen_code": "Am",
+      "latitude_band": "5-20 deg N/S",
+      "temperature": "Long hot summers, short warm winters",
+      "precipitation": "Very wet summers, short dry winters; seasonal wind reversal",
+      "elevation": "Coastal & lowland",
+      "characteristics": "Transition strip between rainforest and savanna; intense seasonal monsoon rains.",
+      "placement_notes": "Thin strip between Af and Aw, plus coasts with onshore winds; large continents spanning 30 deg facing equatorial oceans.",
+      "culture_hooks": "Predictable monsoon maritime trade networks, seasonal flood agriculture."
+    },
+    {
+      "id": "subtropical_rainforest",
+      "name": "Subtropical Rainforest",
+      "koppen_code": "Cfa/Am transition",
+      "latitude_band": "10-25 deg N/S",
+      "temperature": "Warm year-round",
+      "precipitation": "High humidity and rainfall",
+      "elevation": "Lowland",
+      "characteristics": "Bridge between subtropical dry forest and tropical rainforest."
+    },
+    {
+      "id": "subtropical_dry_forest",
+      "name": "Subtropical / Tropical Dry Forest",
+      "koppen_code": "Aw/As",
+      "latitude_band": "10-25 deg N/S",
+      "temperature": "Warm year-round",
+      "precipitation": "Distinct wet and dry seasons with multi-month droughts",
+      "elevation": "Lowland",
+      "characteristics": "Deciduous tropical trees, rich wildlife (e.g. Indian forests)."
+    },
+    {
+      "id": "tropical_savanna",
+      "name": "Tropical Savanna",
+      "koppen_code": "Aw",
+      "latitude_band": "10-20 deg N/S (up to 25-30 deg with warm currents)",
+      "temperature": "Hot summers, warm winters",
+      "precipitation": "Wet summers, long dry winters; frequent droughts and bushfires",
+      "elevation": "Lowland",
+      "characteristics": "Tall grasses, shrubs, scattered trees (tree vs grassland savanna); bushfires prevent forest takeover.",
+      "placement_notes": "Outside rainforests; both sides of thin islands/peninsulas; avoid filling deep rain shadows.",
+      "culture_hooks": "Nomadic pastoralists, massive herd migrations, open-sky battlefields."
+    },
+    {
+      "id": "hot_desert",
+      "name": "Hot / Arid Desert",
+      "koppen_code": "BWh",
+      "latitude_band": "10-30 deg N/S (Hadley poleward half) or rain shadows",
+      "temperature": "Very harsh hot summers, warm dry winters",
+      "precipitation": "Extremely low; rare flash floods",
+      "elevation": "Lowland or leeward basins",
+      "characteristics": "Sand dunes and/or bare rock, sparse cacti/shrubs, low biodiversity. Thin-continent deserts are milder and foggy.",
+      "placement_notes": "Subtropical ridge, continental interiors, cold currents, offshore winds, leeward rain shadows.",
+      "culture_hooks": "Oasis caravanserais, sand sailors, port-only coastal trade hubs."
+    },
+    {
+      "id": "hot_steppe",
+      "name": "Hot Steppe / Semi-Arid",
+      "koppen_code": "BSh",
+      "latitude_band": "10-35 deg N/S",
+      "temperature": "Hot summers, warm winters",
+      "precipitation": "Low but non-zero year-round",
+      "elevation": "Lowland",
+      "characteristics": "Transition band around deserts and where neither desert nor savanna fits."
+    },
+    {
+      "id": "xeric_shrubland",
+      "name": "Xeric / Semi-Arid Shrubland",
+      "koppen_code": "BSh/BSk",
+      "latitude_band": "20-40 deg N/S",
+      "temperature": "Boiling hot days, freezing winters (continental) or mild coastal",
+      "precipitation": "Low, seasonal spring blooms",
+      "elevation": "Lowland & coastal",
+      "characteristics": "Shrubs, grasses, loose trees, salt-wind adapted coastal flora, vibrant spring wildflowers."
+    },
+    {
+      "id": "mediterranean",
+      "name": "Mediterranean",
+      "koppen_code": "Csa/Csb",
+      "latitude_band": "30-45 deg N/S (west coasts)",
+      "temperature": "Balmy summers, mild winters (rarely very cold)",
+      "precipitation": "Dry summers, rainy winters",
+      "elevation": "Coastal & hills",
+      "characteristics": "Mosaic habitats combining forests, woodlands, shrublands, and grasslands.",
+      "culture_hooks": "Maritime republics, olive/wine agriculture, dense coastal trade."
+    },
+    {
+      "id": "temperate_broadleaf_forest",
+      "name": "Temperate Broadleaf / Deciduous Forest",
+      "koppen_code": "Cfb/Dfb",
+      "latitude_band": "35-55 deg N/S",
+      "temperature": "3 to 23 C baseline, four distinct seasons",
+      "precipitation": "Steady year-round rainfall",
+      "elevation": "Lowland to rolling hills",
+      "characteristics": "Oak, beech, birch; autumn leaf shedding (Europe, Eastern US, Japan).",
+      "culture_hooks": "Agrarian kingdoms, feudal estates, dense central empires."
+    },
+    {
+      "id": "temperate_evergreen_forest",
+      "name": "Temperate Evergreen / Coniferous Forest",
+      "koppen_code": "Cfb/Cfc",
+      "latitude_band": "40-60 deg N/S (cool rainy coasts)",
+      "temperature": "Cooler year-round",
+      "precipitation": "High coastal/orographic rain",
+      "elevation": "Coastal & foothills",
+      "characteristics": "Towering conifers, fir, spruce (Pacific Northwest, Black Forest).",
+      "culture_hooks": "Timber/shipbuilding cultures, mist-shrouded frontier realms."
+    },
+    {
+      "id": "temperate_steppe",
+      "name": "Temperate Steppe",
+      "koppen_code": "BSk",
+      "latitude_band": "35-55 deg N/S (continental interior)",
+      "temperature": "Excruciatingly hot summers, well below freezing winters",
+      "precipitation": "Low to moderate",
+      "elevation": "Interior plains",
+      "characteristics": "Exposed vast grasslands threaded by rivers.",
+      "culture_hooks": "Horse-riding nomads, overland caravan corridors."
+    },
+    {
+      "id": "cold_dry_steppe",
+      "name": "Cold / Dry Steppe & Cold Desert",
+      "koppen_code": "BWk/BSk",
+      "latitude_band": "35-55 deg N/S (high plateaus / rain shadows)",
+      "temperature": "Freezing winters, stark extremes",
+      "precipitation": "Very low (e.g. Gobi Desert)",
+      "elevation": "High plateaus & interiors",
+      "characteristics": "Barren, wind-swept, sparse hardy vegetation."
+    },
+    {
+      "id": "taiga",
+      "name": "Taiga (Boreal Snow Forest)",
+      "koppen_code": "Dfc/Dfd",
+      "latitude_band": "50-70 deg N/S",
+      "temperature": "Long, dark, freezing snowy winters; short summers",
+      "precipitation": "Steady light-to-moderate snow/rain (Polar Front)",
+      "elevation": "Lowland",
+      "characteristics": "Tall thin evergreen pine and spruce reaching for sunlight; deceptive biodiversity with well-camouflaged wildlife.",
+      "culture_hooks": "Fur trappers, timber forts, elusive fantasy megafauna."
+    },
+    {
+      "id": "tundra",
+      "name": "Tundra (Frozen Wastes)",
+      "koppen_code": "ET",
+      "latitude_band": "65-80 deg N/S",
+      "temperature": "Very cold year-round",
+      "precipitation": "Low (cold air holds little moisture)",
+      "elevation": "High-latitude lowland",
+      "characteristics": "No trees; moss, lichens, low shrubs, permafrost."
+    },
+    {
+      "id": "polar_desert_icecap",
+      "name": "Polar Desert / Ice Cap",
+      "koppen_code": "EF",
+      "latitude_band": "75-90 deg N/S",
+      "temperature": "Permanently freezing (down to -50 C avg)",
+      "precipitation": "Extremely low (frozen desert)",
+      "elevation": "Polar ice sheets",
+      "characteristics": "Inhospitable ice sheets, Arctic/Antarctic equivalents."
+    },
+    {
+      "id": "montane_forest",
+      "name": "Montane Forest",
+      "koppen_code": "H (Highland)",
+      "latitude_band": "Any latitude (elevation driven)",
+      "temperature": "Cooler than surrounding lowlands",
+      "precipitation": "High on windward slopes",
+      "elevation": "Mid-to-high mountain slopes (>800 m)",
+      "characteristics": "Varies by regional climate (tropical, Mediterranean, temperate); thins out with altitude into sub-alpine stunted trees."
+    },
+    {
+      "id": "alpine_tundra",
+      "name": "Alpine Tundra",
+      "koppen_code": "ETH (Highland)",
+      "latitude_band": "Any latitude (above tree line)",
+      "temperature": "Cold and windy; snowy winters, brief green summers",
+      "precipitation": "Variable snow/wind",
+      "elevation": "High mountain peaks",
+      "characteristics": "Rocky, low shrubbery, no trees."
+    }
+  ]
+}

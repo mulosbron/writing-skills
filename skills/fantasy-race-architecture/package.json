@@ -1,0 +1,30 @@
+{
+  "name": "@writing-skills/fantasy-race-architecture",
+  "version": "1.0.0",
+  "description": "AI agent skills, JavaScript tools, and CLI scripts for internal-first fantasy race worldbuilding, balance pattern matrices, congruent evolutionary loops, and Gunshot Test validation.",
+  "type": "commonjs",
+  "main": "tools/index.js",
+  "bin": {
+    "race-kit": "scripts/cli.js"
+  },
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "validate": "node scripts/validate-skills.js",
+    "demo:costume": "node scripts/cli.js audit-costume congruent-evolution-loop/examples/shore-hill-mountain-case-study.json",
+    "demo:loop": "node scripts/cli.js check-loop congruent-evolution-loop/examples/shore-hill-mountain-case-study.json",
+    "demo:gunshot": "node scripts/cli.js gunshot-test congruent-evolution-loop/examples/shore-hill-mountain-case-study.json"
+  },
+  "keywords": [
+    "writing-skills",
+    "worldbuilding",
+    "storytelling",
+    "creative-writing",
+    "story-bible",
+    "fantasy-races",
+    "ai-agents"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "world-foundations",
+  "version": "1.0.0",
+  "description": "Comprehensive worldbuilding skillset covering Cartography, Climate/Koppen, Biomes, Economy/Trade/Ports, and Conlangs/Historical Linguistics.",
+  "skills": [
+    {"name": "cartography-and-maps", "path": "cartography-and-maps/SKILL.md"},
+    {"name": "climate-and-koppen", "path": "climate-and-koppen/SKILL.md"},
+    {"name": "biomes-and-ecosystems", "path": "biomes-and-ecosystems/SKILL.md"},
+    {"name": "economy-trade-and-ports", "path": "economy-trade-and-ports/SKILL.md"},
+    {"name": "conlang-and-linguistics", "path": "conlang-and-linguistics/SKILL.md"}
+  ],
+  "tools": {
+    "data": [
+      "tools/data/biomes_catalog.json",
+      "tools/data/koppen_hadley_rules.json",
+      "tools/data/harbor_types_and_cases.json",
+      "tools/data/currency_archetypes.json",
+      "tools/data/ipa_and_scripts_reference.json"
+    ],
+    "schemas": [
+      "tools/schemas/world_map_profile.schema.json",
+      "tools/schemas/economy_onion_profile.schema.json",
+      "tools/schemas/harbor_assessment.schema.json",
+      "tools/schemas/conlang_profile.schema.json"
+    ],
+    "templates": [
+      "tools/templates/continent_design_sheet.md",
+      "tools/templates/economy_blueprint_worksheet.md",
+      "tools/templates/port_city_blueprint.md",
+      "tools/templates/conlang_profile_worksheet.md"
+    ]
+  },
+  "scripts": [
+    "scripts/worldbuilding_cli.py",
+    "scripts/koppen_biome_classifier.py",
+    "scripts/map_tectonics_and_cartography.py",
+    "scripts/economy_and_trade_sim.py",
+    "scripts/harbor_viability_scorer.py",
+    "scripts/conlang_wordgen.py",
+    "scripts/conlang_diachronic_evolver.py",
+    "scripts/tests/test_all_scripts.py"
+  ]
+}

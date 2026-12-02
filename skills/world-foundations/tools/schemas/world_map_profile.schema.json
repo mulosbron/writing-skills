@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldMapProfile",
+  "type": "object",
+  "required": ["world_name", "body_type", "map_perspective", "orientation", "tectonic_plates"],
+  "properties": {
+    "world_name": {"type": "string"},
+    "body_type": {"type": "string", "enum": ["earth_like_planet", "tidally_locked_moon", "flat_disc", "other"]},
+    "map_perspective": {"type": "string", "enum": ["objective_worldbuilder", "diegetic_navigation", "diegetic_religious_narrative", "diegetic_schematic_roads", "diegetic_political_claim"]},
+    "orientation": {"type": "string", "enum": ["north_up", "east_up_sunrise", "south_up_river", "polar_center", "sacred_city_center", "hubward_rimward"]},
+    "tech_era": {"type": "string"},
+    "tectonic_plates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "boundary_type", "resulting_features"],
+        "properties": {
+          "name": {"type": "string"},
+          "boundary_type": {"type": "string", "enum": ["convergent", "divergent", "transform"]},
+          "resulting_features": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "has_graticule_grid": {"type": "boolean"},
+    "cultural_distortions": {"type": "array", "items": {"type": "string"}}
+  }
+}

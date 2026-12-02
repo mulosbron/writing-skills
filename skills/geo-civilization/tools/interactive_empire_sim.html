@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empire & Trade Network Simulator</title>
+<style>
+  :root { --bg: #0f172a; --panel: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
+  header { padding: 14px 24px; background: var(--panel); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  header h1 { margin: 0; font-size: 1.15rem; }
+  header span { color: var(--muted); font-size: 0.85rem; }
+  main { display: grid; grid-template-columns: 320px 1fr; gap: 16px; padding: 16px; flex: 1; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .control { margin-bottom: 12px; }
+  .control label { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 4px; color: #cbd5e1; }
+  .control input[type=range] { width: 100%; accent-color: var(--accent); }
+  .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  button { background: var(--accent); color: #0f172a; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
+  button.secondary { background: #334155; color: var(--text); }
+  button:hover { opacity: 0.9; }
+  canvas { width: 100%; max-width: 780px; height: auto; border-radius: 8px; border: 1px solid var(--border); background: #0c2340; display: block; margin: 0 auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.82rem; }
+  th, td { padding: 7px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { color: var(--muted); font-weight: 600; }
+  .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+  .legend { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 10px; font-size: 0.8rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Empire, Trade Network & Evolutionary Specialization Simulator</h1>
+  <span>Travel Cost • Shallow-Water Fisheries • Pass-Through Power • +10% / -10% Mutation</span>
+</header>
+<main>
+  <section class="panel">
+    <div class="control">
+      <label>Incoming Trade Connections (N) <strong id="vTrades">3</strong></label>
+      <input id="sTrades" type="range" min="0" max="4" step="1" value="3">
+    </div>
+    <div class="control">
+      <label>Water Trade Discount <strong id="vWater">0.40</strong></label>
+      <input id="sWater" type="range" min="0.15" max="1.00" step="0.05" value="0.40">
+    </div>
+    <div class="control">
+      <label>Travel Cost vs. Power <strong id="vPower">0.50</strong></label>
+      <input id="sPower" type="range" min="0.00" max="1.00" step="0.05" value="0.50">
+    </div>
+    <div class="control">
+      <label>Attacker Bonus <strong id="vAttack">0.20</strong></label>
+      <input id="sAttack" type="range" min="0.00" max="0.80" step="0.05" value="0.20">
+    </div>
+    <div class="control">
+      <label>Agriculture (0) ↔ Trade (1) <strong id="vTradeW">0.50</strong></label>
+      <input id="sTradeW" type="range" min="0.00" max="1.00" step="0.05" value="0.50">
+    </div>
+    <div class="control">
+      <label><input id="cRoutes" type="checkbox" checked> Show Trade Routes</label>
+    </div>
+    <div class="btn-row">
+      <button id="btnRun">Simulate</button>
+      <button id="btnEvolve">Evolve +10 Generations</button>
+      <button id="btnReset" class="secondary">New Map</button>
+    </div>
+    <p style="font-size:0.78rem;color:var(--muted);margin-top:12px;line-height:1.45;">
+      <strong>Evolution Rule:</strong> Each generation every capital gets 10% faster on one random terrain and 10% slower on another. A capital that gains territory keeps the new strategy.
+    </p>
+    <div style="font-size:0.82rem;color:#38bdf8;margin-top:8px;">Generation: <strong id="genCount">0</strong></div>
+  </section>
+
+  <section class="panel">
+    <canvas id="mapCanvas" width="760" height="440"></canvas>
+    <div class="legend">
+      <span>■ Light Color: Land Borders</span>
+      <span>▤ Striped Area: Shallow-Water Control</span>
+      <span>▲ Mountain</span>
+      <span>~ River</span>
+      <span>— White Lines: Trade Routes</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Capital</th><th>Territory</th><th>Shallow Water</th><th>Power</th><th>Best Specialty</th></tr>
+      </thead>
+      <tbody id="statsBody"></tbody>
+    </table>
+  </section>
+</main>
+
+<script>
+const W = 38, H = 22, CELL = 20;
+const TERRAINS = ["plains","river","forest","mountain","desert","shallow_water","deep_sea"];
+const BASE_COST = { plains:1.0, river:0.65, forest:1.8, mountain:4.2, desert:3.8, shallow_water:1.25, deep_sea:5.5 };
+const AGRI_VAL  = { plains:3.0, river:4.5, forest:1.2, mountain:0.3, desert:0.1, shallow_water:0.6, deep_sea:0.0 };
+const COLORS    = ["#ef4444","#3b82f6","#10b981","#f59e0b","#a855f7"];
+
+let grid = [], cities = [], generation = 0;
+
+function seededRand(seed) {
+  let s = seed % 2147483647; if (s <= 0) s += 2147483646;
+  return () => (s = s * 16807 % 2147483647) / 2147483647;
+}
+
+function initWorld(seed = Math.floor(Math.random()*9999)) {
+  const rng = seededRand(seed);
+  generation = 0;
+  document.getElementById("genCount").textContent = "0";
+  grid = Array.from({length: H}, () => Array(W).fill("deep_sea"));
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      const nx = (x - W*0.48)/(W*0.42), ny = (y - H*0.50)/(H*0.42);
+      const d = Math.hypot(nx, ny) + (rng()-0.5)*0.32;
+      const gulf = (x >= W*0.42 && x <= W*0.60 && y >= H*0.50);
+      if (d < 0.92 && !gulf) grid[y][x] = "plains";
+    }
+  }
+  for (let y = 2; y < H-3; y++) {
+    const mx = Math.floor(W*0.35 + Math.sin(y*0.45)*2);
+    if (grid[y][mx] === "plains") grid[y][mx] = "mountain";
+  }
+  for (let y = 1; y < Math.floor(H*0.42); y++) {
+    for (let x = 3; x < W-3; x++) if (grid[y][x]==="plains" && rng()<0.42) grid[y][x] = "forest";
+  }
+  for (let y = Math.floor(H*0.62); y < H-1; y++) {
+    for (let x = 2; x < Math.floor(W*0.34); x++) if (grid[y][x]==="plains" && rng()<0.65) grid[y][x] = "desert";
+  }
+  let rx = Math.floor(W*0.38), ry = 3;
+  for (let i = 0; i < W; i++) {
+    if (rx < W-1 && ry < H-1 && grid[ry][rx] !== "deep_sea") grid[ry][rx] = "river";
+    if (rng() < 0.65) rx++; else ry++;
+  }
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      if (grid[y][x] !== "deep_sea") continue;
+      for (let dy=-1; dy<=1; dy++) for (let dx=-1; dx<=1; dx++) {
+        const nx=x+dx, ny=y+dy;
+        if (nx>=0 && nx<W && ny>=0 && ny<H && grid[ny][nx]!=="deep_sea" && grid[ny][nx]!=="shallow_water") {
+          grid[y][x] = "shallow_water";
+        }
+      }
+    }
+  }
+  const defs = [
+    ["PlainsHub", Math.floor(W*0.22), Math.floor(H*0.38)],
+    ["StraitPort", Math.floor(W*0.47), Math.floor(H*0.44)],
+    ["RiverHead", Math.floor(W*0.65), Math.floor(H*0.34)],
+    ["MountainKeep", Math.floor(W*0.32), Math.floor(H*0.25)],
+    ["CoastCity", Math.floor(W*0.73), Math.floor(H*0.64)]
+  ];
+  cities = defs.map(([name, x, y], i) => {
+    if (grid[y][x]==="deep_sea" || grid[y][x]==="shallow_water") grid[y][x] = "plains";
+    const mult = {}; TERRAINS.forEach(t => mult[t] = 1.0);
+    return { name, x, y, color: COLORS[i], mult };
+  });
+  runAndDraw();
+}
+
+function dijkstra(startX, startY, mult, waterDiscount) {
+  const dist = Array.from({length:H}, () => Array(W).fill(Infinity));
+  const prev = Array.from({length:H}, () => Array(W).fill(null));
+  dist[startY][startX] = 0;
+  const pq = [[0, startX, startY]];
+  const dirs = [[-1,0,1],[1,0,1],[0,-1,1],[0,1,1],[-1,-1,1.414],[1,-1,1.414],[-1,1,1.414],[1,1,1.414]];
+  while (pq.length) {
+    pq.sort((a,b)=>a[0]-b[0]);
+    const [d, x, y] = pq.shift();
+    if (d > dist[y][x]) continue;
+    for (const [dx,dy,step] of dirs) {
+      const nx=x+dx, ny=y+dy;
+      if (nx<0||nx>=W||ny<0||ny>=H) continue;
+      const t = grid[ny][nx];
+      let c = BASE_COST[t] * mult[t];
+      if (t==="shallow_water" || t==="deep_sea") c *= waterDiscount;
+      const nd = d + c*step;
+      if (nd < dist[ny][nx]) { dist[ny][nx]=nd; prev[ny][nx]=[x,y]; pq.push([nd,nx,ny]); }
+    }
+  }
+  return { dist, prev };
+}
+
+function getParams() {
+  return {
+    incoming: parseInt(document.getElementById("sTrades").value, 10),
+    waterDiscount: parseFloat(document.getElementById("sWater").value),
+    powerWeight: parseFloat(document.getElementById("sPower").value),
+    attackBonus: parseFloat(document.getElementById("sAttack").value),
+    tradeWeight: parseFloat(document.getElementById("sTradeW").value),
+    showRoutes: document.getElementById("cRoutes").checked
+  };
+}
+
+function simulate(cityList, p) {
+  const travel = cityList.map(c => dijkstra(c.x, c.y, c.mult, 1.0));
+  const trade  = cityList.map(c => dijkstra(c.x, c.y, c.mult, p.waterDiscount));
+  const pass = Array.from({length:H}, () => Array(W).fill(0));
+  const routes = [];
+
+  cityList.forEach((buyer, bi) => {
+    const opts = [];
+    cityList.forEach((seller, si) => {
+      if (bi !== si) opts.push([trade[si].dist[buyer.y][buyer.x], si]);
+    });
+    opts.sort((a,b)=>a[0]-b[0]);
+    opts.slice(0, p.incoming).forEach(([, si]) => {
+      const path = [];
+      let cur = [buyer.x, buyer.y];
+      while (cur) {
+        path.push(cur);
+        pass[cur[1]][cur[0]]++;
+        cur = trade[si].prev[cur[1]][cur[0]];
+      }
+      routes.push(path);
+    });
+  });
+
+  let powers = cityList.map(() => 1.0);
+  let owners = Array.from({length:H}, () => Array(W).fill(-1));
+  for (let r = 0; r < 3; r++) {
+    for (let y=0; y<H; y++) for (let x=0; x<W; x++) {
+      if (grid[y][x]==="deep_sea") { owners[y][x]=-1; continue; }
+      let best=-1, bestVal=Infinity;
+      for (let i=0; i<cityList.length; i++) {
+        const eff = travel[i].dist[y][x] / (1 + p.powerWeight * Math.pow(powers[i], 1 + p.attackBonus));
+        if (eff < bestVal) { bestVal = eff; best = i; }
+      }
+      owners[y][x] = best;
+    }
+    const agri = cityList.map(()=>0), trd = cityList.map(()=>0);
+    let tAgri = 0, tTrd = 0;
+    for (let y=0; y<H; y++) for (let x=0; x<W; x++) {
+      const o = owners[y][x];
+      if (o >= 0) {
+        agri[o] += AGRI_VAL[grid[y][x]]; tAgri += AGRI_VAL[grid[y][x]];
+        trd[o] += pass[y][x]; tTrd += pass[y][x];
+      }
+    }
+    powers = cityList.map((_, i) => (1-p.tradeWeight)*(tAgri?agri[i]/tAgri:0) + p.tradeWeight*(tTrd?trd[i]/tTrd:0) + 0.05);
+  }
+  const counts = cityList.map(()=>0), waterCounts = cityList.map(()=>0);
+  for (let y=0; y<H; y++) for (let x=0; x<W; x++) {
+    const o = owners[y][x];
+    if (o >= 0) { counts[o]++; if (grid[y][x]==="shallow_water") waterCounts[o]++; }
+  }
+  return { owners, powers, counts, waterCounts, routes };
+}
+
+function draw(res, p) {
+  const ctx = document.getElementById("mapCanvas").getContext("2d");
+  ctx.clearRect(0, 0, W*CELL, H*CELL);
+  for (let y=0; y<H; y++) for (let x=0; x<W; x++) {
+    const t = grid[y][x], o = res.owners[y][x];
+    if (t === "deep_sea") { ctx.fillStyle = "#0c2340"; ctx.fillRect(x*CELL, y*CELL, CELL, CELL); continue; }
+    ctx.fillStyle = o >= 0 ? cities[o].color : "#334155";
+    ctx.globalAlpha = t === "shallow_water" ? 0.35 : 0.78;
+    ctx.fillRect(x*CELL, y*CELL, CELL, CELL);
+    ctx.globalAlpha = 1.0;
+    if (t === "mountain") { ctx.fillStyle = "#e2e8f0"; ctx.font = "12px sans-serif"; ctx.fillText("▲", x*CELL+4, y*CELL+15); }
+    else if (t === "river") { ctx.fillStyle = "#bae6fd"; ctx.font = "13px sans-serif"; ctx.fillText("~", x*CELL+5, y*CELL+15); }
+    else if (t === "forest") { ctx.fillStyle = "rgba(15,23,42,0.45)"; ctx.fillRect(x*CELL+6, y*CELL+6, 8, 8); }
+  }
+  if (p.showRoutes) {
+    ctx.strokeStyle = "rgba(255,255,255,0.45)";
+    ctx.lineWidth = 1.5;
+    res.routes.forEach(path => {
+      ctx.beginPath();
+      path.forEach(([x,y], idx) => {
+        const px = x*CELL + CELL/2, py = y*CELL + CELL/2;
+        if (idx===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+      });
+      ctx.stroke();
+    });
+  }
+  cities.forEach(c => {
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.arc(c.x*CELL+CELL/2, c.y*CELL+CELL/2, 6, 0, Math.PI*2); ctx.fill();
+    ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = "#ffffff"; ctx.font = "bold 11px sans-serif";
+    ctx.fillText(c.name, c.x*CELL-12, c.y*CELL-4);
+  });
+
+  const tbody = document.getElementById("statsBody");
+  tbody.innerHTML = cities.map((c, i) => {
+    const best = Object.entries(c.mult).sort((a,b)=>a[1]-b[1])[0];
+    return `<tr>
+      <td><span class="swatch" style="background:${c.color}"></span>${c.name}</td>
+      <td>${res.counts[i]}</td>
+      <td>${res.waterCounts[i]}</td>
+      <td>${res.powers[i].toFixed(3)}</td>
+      <td>${best[0]} (x${best[1].toFixed(2)})</td>
+    </tr>`;
+  }).join("");
+}
+
+function runAndDraw() {
+  const p = getParams();
+  document.getElementById("vTrades").textContent = p.incoming;
+  document.getElementById("vWater").textContent = p.waterDiscount.toFixed(2);
+  document.getElementById("vPower").textContent = p.powerWeight.toFixed(2);
+  document.getElementById("vAttack").textContent = p.attackBonus.toFixed(2);
+  document.getElementById("vTradeW").textContent = p.tradeWeight.toFixed(2);
+  draw(simulate(cities, p), p);
+}
+
+function evolveStep(steps = 10) {
+  const p = getParams();
+  const mutables = TERRAINS.filter(t => t !== "deep_sea");
+  let base = simulate(cities, p);
+  let bestCounts = [...base.counts];
+  for (let g = 0; g < steps; g++) {
+    const proposals = cities.map(c => {
+      const m = {...c.mult};
+      const i1 = Math.floor(Math.random()*mutables.length);
+      let i2 = Math.floor(Math.random()*mutables.length);
+      while (i2 === i1) i2 = Math.floor(Math.random()*mutables.length);
+      m[mutables[i1]] = Math.max(0.35, m[mutables[i1]] * 0.90);
+      m[mutables[i2]] = Math.min(2.50, m[mutables[i2]] * 1.10);
+      return {...c, mult: m};
+    });
+    const trial = simulate(proposals, p);
+    cities.forEach((_, idx) => {
+      if (trial.counts[idx] > bestCounts[idx]) {
+        cities[idx] = proposals[idx];
+        bestCounts[idx] = trial.counts[idx];
+      }
+    });
+    generation++;
+  }
+  document.getElementById("genCount").textContent = String(generation);
+  runAndDraw();
+}
+
+["sTrades","sWater","sPower","sAttack","sTradeW","cRoutes"].forEach(id => {
+  document.getElementById(id).addEventListener("input", runAndDraw);
+});
+document.getElementById("btnRun").addEventListener("click", runAndDraw);
+document.getElementById("btnEvolve").addEventListener("click", () => evolveStep(10));
+document.getElementById("btnReset").addEventListener("click", () => initWorld());
+initWorld(42);
+</script>
+</body>
+</html>

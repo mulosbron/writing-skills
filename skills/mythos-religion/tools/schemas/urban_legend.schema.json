@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UrbanLegend",
+  "type": "object",
+  "required": ["title", "tone", "setting", "entity_form", "historical_kernel", "taboo_or_bias", "unfalsifiable_gap"],
+  "properties": {
+    "title": { "type": "string" },
+    "tone": { "type": "string", "enum": ["dark", "positive"] },
+    "setting": { "type": "string" },
+    "entity_form": { "type": "string" },
+    "historical_kernel": { "type": "string" },
+    "taboo_or_bias": { "type": "string" },
+    "unfalsifiable_gap": { "type": "string" },
+    "usage_evolution": { "type": "string" },
+    "cultural_mutation": { "type": "object" }
+  }
+}

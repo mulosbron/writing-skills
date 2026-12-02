@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pantheon",
+  "type": "object",
+  "required": ["name", "model", "non_intervention_rule", "deities"],
+  "properties": {
+    "name": { "type": "string" },
+    "model": { "type": "string", "enum": ["pyramid-369", "dual-dichotomy", "kami-local", "monotheistic"] },
+    "non_intervention_rule": { "type": "string" },
+    "idioms": { "type": "array", "items": { "type": "string" } },
+    "deities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "tier", "domains"],
+        "properties": {
+          "name": { "type": "string" },
+          "tier": { "type": "string" },
+          "sphere": { "type": "string" },
+          "domains": { "type": "array", "items": { "type": "string" } },
+          "aspects": { "type": "array", "items": { "type": "object" } },
+          "anchor": { "type": "string" },
+          "worship_motivation": { "type": "string" }
+        }
+      }
+    }
+  }
+}

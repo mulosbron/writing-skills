@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EconomyOnionProfile",
+  "type": "object",
+  "required": ["civilization_name", "layer1_core_wealth", "layer2_steering_model", "layer2_disposal_rights", "layer3_objectives", "currencies"],
+  "properties": {
+    "civilization_name": {"type": "string"},
+    "layer1_core_wealth": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["resource", "utility", "scarcity", "demand"],
+        "properties": {
+          "resource": {"type": "string"},
+          "category": {"type": "string", "enum": ["land", "livestock", "metals", "staple_crops", "luxury_goods", "magical_divine", "labor_info"]},
+          "utility": {"type": "integer", "minimum": 1, "maximum": 10},
+          "scarcity": {"type": "integer", "minimum": 1, "maximum": 10},
+          "demand": {"type": "integer", "minimum": 1, "maximum": 10}
+        }
+      }
+    },
+    "layer2_steering_model": {"type": "string", "enum": ["open_market_unregulated", "regulated_market", "hybrid", "command_palace_temple", "post_scarcity"]},
+    "layer2_disposal_rights": {"type": "string", "enum": ["individual", "feudal_hierarchical", "communal_elder", "state_temple", "ai_or_magical_steward"]},
+    "layer3_objectives": {"type": "array", "items": {"type": "string"}},
+    "currencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "money_type", "base_value_in_silver"],
+        "properties": {
+          "name": {"type": "string"},
+          "money_type": {"type": "string", "enum": ["commodity", "representative", "fiat"]},
+          "unit": {"type": "string"},
+          "base_value_in_silver": {"type": "number"}
+        }
+      }
+    },
+    "historical_shocks": {"type": "array", "items": {"type": "string"}}
+  }
+}

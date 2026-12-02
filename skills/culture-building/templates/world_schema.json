@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Worldbuilding Skillset World Schema",
+  "type": "object",
+  "required": ["world_name", "medium_goal", "cultures"],
+  "properties": {
+    "world_name": { "type": "string" },
+    "medium_goal": {
+      "type": "string",
+      "enum": ["thought_experiment", "linear_narrative", "interactive_game"]
+    },
+    "cultures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "woac_chains", "six_layers", "internal_disagreements"],
+        "properties": {
+          "name": { "type": "string" },
+          "north_star": { "type": "string" },
+          "woac_chains": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["want", "obstacle", "action", "consequence"],
+              "properties": {
+                "want": { "type": "string" },
+                "obstacle": { "type": "string" },
+                "action": { "type": "string" },
+                "consequence": { "type": "string" }
+              }
+            }
+          },
+          "six_layers": {
+            "type": "object",
+            "properties": {
+              "survival_material": { "type": "string" },
+              "social_organization": { "type": "string" },
+              "value_systems": { "type": "string" },
+              "worldview_temporal": { "type": "string" },
+              "symbolic_expression": { "type": "string" },
+              "daily_reflexes": { "type": "string" }
+            }
+          },
+          "everyday_livelihood": {
+            "type": "object",
+            "properties": {
+              "food_producers": { "type": "string" },
+              "common_jobs": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "what_culture_is_wrong_about": { "type": "string" },
+          "internal_disagreements": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "social_classes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "wealth": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "power": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "status": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "mobility_paths_up": { "type": "array", "items": { "type": "string" } },
+          "mobility_cost": { "type": "string" }
+        }
+      }
+    },
+    "politics_and_institutions": {
+      "type": "object",
+      "properties": {
+        "official_authority": { "type": "string" },
+        "real_power_holder": { "type": "string" },
+        "enforcement": { "type": "string" },
+        "pre_existing_tensions": { "type": "array", "items": { "type": "string" } },
+        "institutional_failure_scenario": { "type": "string" }
+      }
+    },
+    "inventions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "problem": { "type": "string" },
+          "clumsy_first_version": { "type": "string" },
+          "emerging_institution": { "type": "string" },
+          "friction_displaced_group": { "type": "string" },
+          "new_problem_created": { "type": "string" }
+        }
+      }
+    }
+  }
+}
