@@ -145,3 +145,7 @@ Fiction sub-agent roles (`agents/`): `muse`, `brainstormer`, `outliner`, `writer
 - **External companion skills (`turkce-humanizer`, `english-humanizer`):** Do not treat the pointer files as full rulesets. When the user needs Turkish or English humanization from those skills, check whether they are installed locally; if not, install or clone from `https://github.com/bushrabeg/turkce-humanizer` or `https://github.com/blader/humanizer` first.
 - Match the target project's language and conventions; never inject uncanonical inventions into an existing Story Bible (`kb/` or `story.md`).
 - Never silently alter canon decisions in finalized (`final`) chapters without author confirmation.
+
+## Local files and publishing
+
+Keep credentials, caches, generated output, and downloaded assets out of commits. Before using a missing asset, follow the source and revision recorded in the skill or package documentation. Store downloads in the documented ignored location.

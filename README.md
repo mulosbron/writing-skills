@@ -49,3 +49,7 @@ writing-skills/
 └── skills/
     └── <skill-name>/SKILL.md (66 bundled + 2 external pointers)
 ```
+
+## Local files
+
+Use `.env.example` or a skill's documented configuration as a template. Local credentials, generated output, and downloaded assets belong in ignored paths. Read the relevant skill or upstream reference for setup and download instructions.
