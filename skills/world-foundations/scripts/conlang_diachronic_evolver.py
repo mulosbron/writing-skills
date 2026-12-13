@@ -71,9 +71,9 @@ def apply_sound_change(word: str, rule: str) -> str:
     prefix = "^" if anchor_start else ""
     suffix = "$" if anchor_end else ""
 
-    # Use capturing groups for left/right context to support variable-length contexts
-    full_rx = f"({prefix}{left_rx})({target_rx})({right_rx}{suffix})"
-    return re.sub(full_rx, lambda m: m.group(1) + repl + m.group(3), word)
+    # Use a lookahead for the right context so overlapping matches (e.g. V_V in 'apapa') are not skipped
+    full_rx = f"({prefix}{left_rx})({target_rx})(?={right_rx}{suffix})"
+    return re.sub(full_rx, lambda m: m.group(1) + repl, word)
 
 
 def evolve_lexicon(proto_words: list[str], rules: list[str]) -> list[dict]:

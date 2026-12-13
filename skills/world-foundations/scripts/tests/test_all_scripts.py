@@ -74,7 +74,9 @@ class TestWorldbuildingSkillset(unittest.TestCase):
     def test_conlang_diachronic_evolver(self):
         evolved = evolver.evolve_lexicon(["kalati"], ["a > e / _C(i|u)", "V > 0 / _#", "t > th / _#"])
         # kalati -> kaleti -> kalet -> kaleth (second 'a' is before t+i)
-        self.assertTrue(evolved[0]["modern"].endswith("th"))
+        self.assertEqual(evolved[0]["modern"], "kaleth")
+        # Overlapping right-context matches (e.g. V_V in 'apapa' -> 'afafa') must both apply
+        self.assertEqual(evolver.apply_sound_change("apapa", "p > f / V_V"), "afafa")
         loan = evolver.adapt_loanword("schola", ["sc", "st"], epenthetic_vowel="y")
         self.assertEqual(loan["adapted_loanword"], "yschola")
         demo = evolver.run_demo()
